@@ -1,0 +1,10 @@
+[project]
+name = "safeose-maris-artifact"
+version = "0.1.0"
+description = "Reproducible OpenMaris egress evaluation on A2A and NLIP"
+requires-python = ">=3.11"
+dependencies = ["openmaris[a2a]==0.1.0", "maris-nlip==0.1.0"]
+
+[tool.uv.sources]
+openmaris = { git = "https://github.com/jiancui-research/maris-a2a.git", rev = "81cffd1cdd4eb517c589ee2f6f24151936dbd249" }
+maris-nlip = { git = "https://github.com/jiancui-research/maris-nlip.git", rev = "c85b6adc33b6b8533d4a4ab307d118a06d58d5ab" }

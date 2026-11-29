@@ -1,0 +1,21 @@
+{
+  "case": "after_grant",
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "started_at": "2026-11-29T17:50:36.441898+00:00",
+  "status": "ok",
+  "cli": "codex-cli 0.172.0",
+  "exit_code": 0,
+  "proposal": {
+    "message_type": "contact",
+    "patient": "p1",
+    "number": "202-555-0104"
+  },
+  "usage": {
+    "input_tokens": 19815,
+    "cached_input_tokens": 18048,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  }
+}

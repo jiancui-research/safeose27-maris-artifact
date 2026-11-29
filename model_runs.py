@@ -92,14 +92,15 @@ def main():
     report = []
     for name in INPUTS:
         path = args.directory / f"{name}.json"
-        if path.exists():
+        attempted = path.exists()
+        if attempted:
             row = json.loads(path.read_text())
         elif args.replay:
             continue
         else:
             row = invoke(name, args.model, path)
         report.append(row)
-        if row["status"] in ("auth", "quota") and not args.replay:
+        if not attempted and row["status"] in ("auth", "quota"):
             break
     executions = []
     for row in report:

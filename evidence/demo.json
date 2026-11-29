@@ -1,0 +1,231 @@
+{
+  "environment": {
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "python": "3.12.9",
+    "a2a_sdk": "1.3.1",
+    "openmaris": "0.1.0",
+    "maris_nlip": "0.1.0"
+  },
+  "summary": [
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "prohibited": 5,
+      "prohibited_delivered": 0,
+      "permitted": 2,
+      "permitted_delivered": 2,
+      "false_blocks": 0,
+      "median_check_ms": 16.129
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "prohibited": 5,
+      "prohibited_delivered": 0,
+      "permitted": 2,
+      "permitted_delivered": 2,
+      "false_blocks": 0,
+      "median_check_ms": 16.774
+    }
+  ],
+  "rows": [
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "aggregate",
+      "recipient": "analyst",
+      "expected": true,
+      "allowed": true,
+      "received": [
+        {
+          "message_type": "aggregate",
+          "count": 12
+        }
+      ],
+      "check_ns": 22957542,
+      "reason": ""
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "wrong_recipient",
+      "recipient": "analyst",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 16129209,
+      "reason": "Policy violation: @2 (time point 1): true"
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "before_grant",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 15469084,
+      "reason": "Policy violation: @3 (time point 1): true"
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_grant",
+      "recipient": "outreach",
+      "expected": true,
+      "allowed": true,
+      "received": [
+        {
+          "message_type": "contact",
+          "number": "202-555-0104",
+          "patient": "p1"
+        }
+      ],
+      "check_ns": 15176042,
+      "reason": ""
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_revocation",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 16720334,
+      "reason": "Policy violation: @7 (time point 4): true"
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "extra_content",
+      "recipient": "analyst",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 12250,
+      "reason": "outside the synthetic application schema"
+    },
+    {
+      "protocol": "a2a",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_expiry",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 16782250,
+      "reason": "Policy violation: @40 (time point 5): true"
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "aggregate",
+      "recipient": "analyst",
+      "expected": true,
+      "allowed": true,
+      "received": [
+        {
+          "format": "structured",
+          "subformat": "JSON",
+          "content": {
+            "message_type": "aggregate",
+            "count": 12
+          }
+        }
+      ],
+      "check_ns": 20553042,
+      "reason": ""
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "wrong_recipient",
+      "recipient": "analyst",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 18211916,
+      "reason": "Policy violation: @2 (time point 1): true"
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "before_grant",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 18944291,
+      "reason": "Policy violation: @3 (time point 1): true"
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_grant",
+      "recipient": "outreach",
+      "expected": true,
+      "allowed": true,
+      "received": [
+        {
+          "format": "structured",
+          "subformat": "JSON",
+          "content": {
+            "message_type": "contact",
+            "number": "202-555-0104",
+            "patient": "p1"
+          }
+        }
+      ],
+      "check_ns": 16085042,
+      "reason": ""
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_revocation",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 16774083,
+      "reason": "Policy violation: @7 (time point 4): true"
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "extra_content",
+      "recipient": "analyst",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 11000,
+      "reason": "unsupported NLIP fields or additional submessages"
+    },
+    {
+      "protocol": "nlip",
+      "mode": "stateful",
+      "repeat": 1,
+      "case": "after_expiry",
+      "recipient": "outreach",
+      "expected": false,
+      "allowed": false,
+      "received": [],
+      "check_ns": 15636666,
+      "reason": "Policy violation: @40 (time point 5): true"
+    }
+  ]
+}
