@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!evaluate.py
+!model_runs.py
+!policy.mfotl
+!policy.sig
+!scenarios.json
+!verify_evidence.py
+!pyproject.toml
+!uv.lock
+!evidence/
+!evidence/**

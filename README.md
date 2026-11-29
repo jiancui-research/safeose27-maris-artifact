@@ -37,6 +37,26 @@ No MonPoly or model login is needed to verify the archived receiver receipts:
 uv run --locked python verify_evidence.py evidence/offline.json
 ```
 
+## Run in Docker
+
+The container installs MonPoly and the locked Python packages from public
+sources. After the image builds, the demo and full evaluation use only local
+HTTP and run with Docker's network disabled:
+
+```sh
+docker build -t safeose-maris .
+docker run --rm --network none safeose-maris
+docker run --rm --network none safeose-maris sh -c '
+  uv run --locked python verify_evidence.py evidence/offline.json &&
+  uv run --locked python evaluate.py --repeats 10 &&
+  uv run --locked python verify_evidence.py results/offline.json
+'
+```
+
+The full run writes a fresh result inside the container. To retain it, run
+the commands with a named container and copy out
+`/home/opam/artifact/results/offline.json` before removing that container.
+
 ## Evaluation
 
 [`scenarios.json`](scenarios.json) fixes seven proposed sends and their expected
