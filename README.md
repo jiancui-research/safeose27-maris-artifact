@@ -93,8 +93,8 @@ uv run --locked python model_runs.py --replay --directory evidence/model
 
 ## Report and demo materials
 
-The [release](https://github.com/jiancui-research/safeose27-maris-artifact/releases/tag/safeose27-v1)
-contains the report PDF and the 3:45 silent reference cut. Follow
+The [release](https://github.com/jiancui-research/safeose27-maris-artifact/releases/tag/safeose27-v2)
+contains the seven-page report, editable PowerPoint figures and the 3:45 silent reference cut. Follow
 [the author script](demo/pitch.md) to make the author-presented recording.
 The cut uses the actual adapter source and recorded receiver evidence.
 
