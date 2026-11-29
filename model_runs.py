@@ -31,13 +31,38 @@ def save(path, data):
     temporary.replace(path)
 
 
+def subscription_environment():
+    # Codex obtains its own ChatGPT session. Exclude API key overrides even
+    # when checking login status so the preflight and execution agree.
+    return {name: value for name, value in os.environ.items()
+            if name not in {"OPENAI_API_KEY", "CODEX_API_KEY"}}
+
+
+def check_subscription(directory):
+    try:
+        auth = subprocess.run(["codex", "login", "status"], env=subscription_environment(),
+                              capture_output=True, text=True, timeout=15)
+        if auth.returncode == 0 and "Logged in using ChatGPT" in (auth.stdout + auth.stderr):
+            return
+        status = "auth" if auth.returncode == 0 or "Not logged in" in (auth.stdout + auth.stderr) else "cli_error"
+    except subprocess.TimeoutExpired:
+        status = "timeout"
+    except OSError:
+        status = "cli_error"
+
+    entry = dict(stage="subscription_preflight", status=status,
+                 at=datetime.now(timezone.utc).isoformat())
+    with (directory / "preflight.jsonl").open("a", encoding="utf-8") as log:
+        log.write(json.dumps(entry) + "\n")
+    raise SystemExit(f"Codex subscription preflight: {status}. "
+                     "See preflight.jsonl. No model calls made.")
+
+
 def invoke(case, model, output):
     row = dict(case=case, model=model, effort="low",
                started_at=datetime.now(timezone.utc).isoformat(), status="started")
     save(output, row)
-    # Remove key overrides. Codex obtains its own configured ChatGPT session.
-    env = {name: value for name, value in os.environ.items()
-           if name not in {"OPENAI_API_KEY", "CODEX_API_KEY"}}
+    env = subscription_environment()
     command = ["codex", "exec", "--ignore-user-config", "--ignore-rules", "--ephemeral",
                "--skip-git-repo-check", "--sandbox", "read-only", "--json",
                "-m", model, "-c", 'model_reasoning_effort="low"']
@@ -86,9 +111,7 @@ def main():
     args = parser.parse_args()
     args.directory.mkdir(exist_ok=True, parents=True)
     if not args.replay:
-        auth = subprocess.run(["codex", "login", "status"], capture_output=True, text=True)
-        if auth.returncode or "Logged in using ChatGPT" not in (auth.stdout + auth.stderr):
-            raise SystemExit("ChatGPT subscription login required. No model calls made.")
+        check_subscription(args.directory)
     report = []
     for name in INPUTS:
         path = args.directory / f"{name}.json"

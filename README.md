@@ -60,7 +60,10 @@ checks are excluded. Wall-clock timings vary across machines.
 subscription via Codex CLI. It sends only synthetic input in an ephemeral
 read-only workspace. It records one first attempt per case. Each saved
 proposal can be replayed over both local transports. Archive an attempt
-directory before retrying with a new directory. See `--help` for flags.
+directory before retrying with a new directory. Login or CLI setup failures are
+recorded in `preflight.jsonl` without sending a model request. Run the same
+command after restoring ChatGPT login or quota to resume cases with no saved
+attempt. See `--help` for flags.
 
 Replay the three archived proposals with the same local stateful policy:
 
