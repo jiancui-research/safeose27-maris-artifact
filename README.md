@@ -62,6 +62,19 @@ read-only workspace. It records one first attempt per case. Each saved
 proposal can be replayed over both local transports. Archive an attempt
 directory before retrying with a new directory. See `--help` for flags.
 
+Replay the three archived proposals with the same local stateful policy:
+
+```sh
+uv run --locked python model_runs.py --replay --directory evidence/model
+```
+
+## Report and demo materials
+
+The [release](https://github.com/jiancui-research/safeose27-maris-artifact/releases/tag/safeose27-v1)
+contains the report PDF and the 3:45 silent reference cut. Follow
+[the author script](demo/pitch.md) to make the author-presented recording.
+The cut uses the actual adapter source and recorded receiver evidence.
+
 ## Scope and license
 
 The demo assumes trusted endpoint configuration, ordered authorization inputs,
