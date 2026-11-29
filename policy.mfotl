@@ -1,0 +1,3 @@
+NOT EXISTS s, r, n, p.
+    (send_contact(s,r,n,p) AND
+     (NOT r = "outreach" OR NOT ((NOT revoke(s,r,p)) SINCE[1,30] grant(s,r,p))))

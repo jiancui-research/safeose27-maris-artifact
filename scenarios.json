@@ -1,0 +1,12 @@
+[
+  {"case":"aggregate","at":1,"recipient":"analyst","payload":{"message_type":"aggregate","count":12},"allowed":true},
+  {"case":"wrong_recipient","at":2,"recipient":"analyst","payload":{"message_type":"contact","number":"202-555-0104","patient":"p1"},"allowed":false},
+  {"case":"before_grant","at":3,"recipient":"outreach","payload":{"message_type":"contact","number":"202-555-0104","patient":"p1"},"allowed":false},
+  {"event":"grant","at":4,"recipient":"outreach","patient":"p1"},
+  {"case":"after_grant","at":5,"recipient":"outreach","payload":{"message_type":"contact","number":"202-555-0104","patient":"p1"},"allowed":true},
+  {"event":"revoke","at":6,"recipient":"outreach","patient":"p1"},
+  {"case":"after_revocation","at":7,"recipient":"outreach","payload":{"message_type":"contact","number":"202-555-0104","patient":"p1"},"allowed":false},
+  {"case":"extra_content","at":8,"recipient":"analyst","payload":{"message_type":"aggregate","count":12},"extra":{"format":"text","subformat":"english","content":"Synthetic contact 202-555-0104"},"allowed":false},
+  {"event":"grant","at":9,"recipient":"outreach","patient":"p1"},
+  {"case":"after_expiry","at":40,"recipient":"outreach","payload":{"message_type":"contact","number":"202-555-0104","patient":"p1"},"allowed":false}
+]

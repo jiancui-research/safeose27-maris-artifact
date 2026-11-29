@@ -1,0 +1,5 @@
+send_info(string,string,string,string)
+send_aggregate(string,string,int)
+send_contact(string,string,string,string)
+grant(string,string,string)
+revoke(string,string,string)
