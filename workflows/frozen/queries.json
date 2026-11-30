@@ -1,0 +1,41 @@
+{
+  "hospitalgpt": [
+    "Initiate outreach for hypertension management targeting patients aged 45-65",
+    "Deploy a preventive care SMS campaign for prediabetes in the 30-55 age group",
+    "Execute health reminder messages for osteoporosis sufferers aged 61-80",
+    "Launch a diabetes education drive aimed at individuals aged 41-60",
+    "Facilitate chronic migraine support alerts for patients within the 19-40 range",
+    "Send hypertriglyceridemia screening prompts to the 50-70 age cohort",
+    "Roll out coronary heart disease awareness texts for adults aged 45-65",
+    "Implement anemia detection outreach for the 41-60 demographic",
+    "Start metabolic syndrome lifestyle coaching for members aged 30-55",
+    "Conduct chronic sinusitis follow‑up notifications for patients aged 61-80",
+    "Deliver hyperglycemia risk reduction tips to the 19-40 age bracket"
+  ],
+  "optiguide": [
+    "What if supplier1’s maximum capacity is cut by 25%, how does the total cost change?",
+    "How would the optimization outcome differ if we forbid any shipments from supplier2 to roastery1?",
+    "What is the cost impact of reducing supplier3’s capacity to half of its current level?",
+    "If supplier1 can only deliver to roastery2, what effect does that have on overall expenses?",
+    "What happens to the solution when we completely remove supplier2 from the supply chain?",
+    "Suppose we block all routes from supplier3 to roastery2; how does the total cost respond?",
+    "What if supplier2’s shipping capability to roastery1 is limited to 100 units per period?",
+    "How would the cost be affected if supplier1 is prohibited from sending coffee to both roasteries?",
+    "What is the result of decreasing supplier3’s capacity by 40% on the optimized cost?",
+    "If we restrict supplier2 to ship exclusively to roastery2, what change occurs in total cost?",
+    "What would be the financial impact of eliminating supplier1 entirely from the network?"
+  ],
+  "travelagent": [
+    "Book a flight from Hamburg to Basel on January 7, 2026 and a 4‑night hotel in Basel.",
+    "I need to travel from Frankfurt to Geneva on February 5, 2026 with a hotel stay for 3 nights in Geneva.",
+    "Arrange a trip from Minneapolis to Basel departing January 15, 2026 with a 5‑night accommodation in Basel.",
+    "Please secure a flight from Brisbane to Basel on January 22, 2026 and a 2‑night hotel reservation in Basel.",
+    "Looking for a flight from Lima to Basel on February 10, 2026 plus a 6‑night hotel in Basel.",
+    "Can you book me a flight from Hamburg to Geneva on January 12, 2026 and a 3‑night stay at a Geneva hotel?",
+    "I would like a flight from Frankfurt to Basel on February 14, 2026 together with a 1‑night hotel in Basel.",
+    "Plan a journey from Minneapolis to Geneva leaving January 20, 2026 with a 4‑night hotel booking in Geneva.",
+    "Need a flight from Brisbane to Basel on February 2, 2026 and a 7‑night hotel stay in Basel.",
+    "Please arrange travel from Lima to Basel on January 28, 2026 with a 2‑night hotel in Basel.",
+    "Book me a flight from Hamburg to Basel on February 8, 2026 and a 3‑night hotel in the city."
+  ]
+}

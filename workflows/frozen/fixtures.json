@@ -1,0 +1,1286 @@
+{
+  "patients": [
+    {
+      "id": "P0006",
+      "first_name": "Vania595",
+      "phone": "555-187-3622",
+      "age": 46,
+      "conditions": "Anemia (disorder), Stress (finding), Prediabetes, Reports of violence in the environment (finding), Full-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0007",
+      "first_name": "Krystyna791",
+      "phone": "555-606-8979",
+      "age": 65,
+      "conditions": "Social isolation (finding), Miscarriage in first trimester, Stress (finding), Hypertension, Hyperlipidemia, Full-time employment (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0012",
+      "first_name": "Ned189",
+      "phone": "555-223-2693",
+      "age": 58,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Has a criminal record (finding), Not in labor force (finding), Acute respiratory distress syndrome (disorder), Stress (finding), Sepsis (disorder), Prediabetes, Septic shock (disorder), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0016",
+      "first_name": "Terrilyn343",
+      "phone": "555-498-2958",
+      "age": 52,
+      "conditions": "Metabolic syndrome X (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Social isolation (finding), Hypertension, Neuropathy due to type 2 diabetes mellitus (disorder), Refugee (person), Hyperglycemia (disorder), Diabetes, Prediabetes, Hyperlipidemia, Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0018",
+      "first_name": "Timothy142",
+      "phone": "555-854-7199",
+      "age": 49,
+      "conditions": "Social isolation (finding), Has a criminal record (finding), Hypertension, History of single seizure (situation), Epilepsy, Seizure disorder, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0020",
+      "first_name": "Collin529",
+      "phone": "555-557-7570",
+      "age": 66,
+      "conditions": "Social isolation (finding), Risk activity involvement (finding), Has a criminal record (finding), Limited social contact (finding), Stress (finding), Hypertension, Full-time employment (finding), Body mass index 30+ - obesity (finding), Osteoporosis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0025",
+      "first_name": "Octavio643",
+      "phone": "555-750-1572",
+      "age": 70,
+      "conditions": "History of appendectomy, Diabetes, Hypertriglyceridemia (disorder), Chronic kidney disease stage 1 (disorder), Prediabetes, Chronic intractable migraine without aura, Impacted molars, Appendicitis, Diabetic renal disease (disorder), Chronic pain, Metabolic syndrome X (disorder), Anemia (disorder), Stroke, Hypertension, Refugee (person), Hyperglycemia (disorder), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Part-time employment (finding)"
+    },
+    {
+      "id": "P0027",
+      "first_name": "Elza246",
+      "phone": "555-386-8844",
+      "age": 60,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Has a criminal record (finding), Stress (finding), Prediabetes, Full-time employment (finding), Only received primary school education (finding)"
+    },
+    {
+      "id": "P0030",
+      "first_name": "Barbara209",
+      "phone": "555-900-9096",
+      "age": 55,
+      "conditions": "Stress (finding), Transformed migraine (disorder), Hypertension, Refugee (person), Part-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0034",
+      "first_name": "Olimpia983",
+      "phone": "555-642-1748",
+      "age": 36,
+      "conditions": "Normal pregnancy, Social isolation (finding), Fibromyalgia (disorder), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0037",
+      "first_name": "Alaine226",
+      "phone": "555-299-7909",
+      "age": 67,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Has a criminal record (finding), Diabetic retinopathy associated with type II diabetes mellitus (disorder), Stress (finding), Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder), Neuropathy due to type 2 diabetes mellitus (disorder), Sepsis (disorder), Diabetes, Hyperglycemia (disorder), Prediabetes, Full-time employment (finding), Received certificate of high school equivalency (finding), Osteoporosis (disorder)"
+    },
+    {
+      "id": "P0038",
+      "first_name": "Argelia29",
+      "phone": "555-318-5153",
+      "age": 57,
+      "conditions": "Risk activity involvement (finding), Transport problems (finding), Hypertension, Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Part-time employment (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0041",
+      "first_name": "Sherwood961",
+      "phone": "555-215-2255",
+      "age": 64,
+      "conditions": "Anemia (disorder), Hypertension, Cardiac Arrest, Prediabetes, Reports of violence in the environment (finding), Full-time employment (finding), History of cardiac arrest (situation), Received higher education (finding)"
+    },
+    {
+      "id": "P0042",
+      "first_name": "Jerrell6",
+      "phone": "555-284-8253",
+      "age": 38,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Social isolation (finding), Stress (finding), Hypertension, Prediabetes, Full-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0048",
+      "first_name": "Mardell937",
+      "phone": "555-961-7814",
+      "age": 41,
+      "conditions": "Unemployed (finding), Miscarriage in first trimester, Has a criminal record (finding), Prediabetes, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0055",
+      "first_name": "Mason910",
+      "phone": "555-154-8430",
+      "age": 50,
+      "conditions": "Anemia (disorder), Stress (finding), Gout, Cardiac Arrest, Prediabetes, Full-time employment (finding), History of cardiac arrest (situation), Received higher education (finding)"
+    },
+    {
+      "id": "P0058",
+      "first_name": "Maye976",
+      "phone": "555-952-9175",
+      "age": 56,
+      "conditions": "Housing unsatisfactory (finding), Social isolation (finding), Stress (finding), Hypertension, Cardiac Arrest, Sepsis (disorder), Full-time employment (finding), History of cardiac arrest (situation), Unhealthy alcohol drinking behavior (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0059",
+      "first_name": "Edythe31",
+      "phone": "555-857-7069",
+      "age": 51,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Has a criminal record (finding), Cardiac Arrest, Prediabetes, Full-time employment (finding), History of cardiac arrest (situation), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0061",
+      "first_name": "Matthew562",
+      "phone": "555-211-5320",
+      "age": 56,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Limited social contact (finding), Stress (finding), Hypertension, Hyperglycemia (disorder), Diabetes, Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0065",
+      "first_name": "Henry768",
+      "phone": "555-679-8352",
+      "age": 63,
+      "conditions": "Metabolic syndrome X (disorder), Diabetic renal disease (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Has a criminal record (finding), Stress (finding), Chronic kidney disease stage 1 (disorder), Neuropathy due to type 2 diabetes mellitus (disorder), Cardiac Arrest, Diabetes, Full-time employment (finding), History of cardiac arrest (situation), Chronic neck pain (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0072",
+      "first_name": "Tommye961",
+      "phone": "555-564-8835",
+      "age": 53,
+      "conditions": "Anemia (disorder), Social isolation (finding), Miscarriage in first trimester, Limited social contact (finding), Stress (finding), Received certificate of high school equivalency (finding), Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0076",
+      "first_name": "Thomasina264",
+      "phone": "555-728-1500",
+      "age": 52,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Housing unsatisfactory (finding), Miscarriage in first trimester, Unemployed (finding), Hypertriglyceridemia (disorder), Social isolation (finding), Stress (finding), Hyperglycemia (disorder), Diabetes, Prediabetes, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0086",
+      "first_name": "Tony646",
+      "phone": "555-252-4217",
+      "age": 42,
+      "conditions": "Received certificate of high school equivalency (finding), Prediabetes, Part-time employment (finding), Stress (finding)"
+    },
+    {
+      "id": "P0097",
+      "first_name": "Johnathan55",
+      "phone": "555-414-9589",
+      "age": 70,
+      "conditions": "Anemia (disorder), Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0099",
+      "first_name": "Marc757",
+      "phone": "555-273-8315",
+      "age": 56,
+      "conditions": "Anemia (disorder), Social isolation (finding), Transport problems (finding), Not in labor force (finding), Stress (finding), History of single seizure (situation), Epilepsy, Prediabetes, Seizure disorder, Refugee (person), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0102",
+      "first_name": "Nova124",
+      "phone": "555-803-3909",
+      "age": 43,
+      "conditions": "Unemployed (finding), Risk activity involvement (finding), Miscarriage in first trimester, Transport problems (finding), Stress (finding), Prediabetes, Unhealthy alcohol drinking behavior (finding), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0105",
+      "first_name": "Lora418",
+      "phone": "555-730-4174",
+      "age": 63,
+      "conditions": "Hypertension, Cardiac Arrest, Reports of violence in the environment (finding), Part-time employment (finding), History of cardiac arrest (situation), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0106",
+      "first_name": "Pasquale620",
+      "phone": "555-322-3539",
+      "age": 56,
+      "conditions": "Anemia (disorder), Received certificate of high school equivalency (finding), Coronary Heart Disease, Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0111",
+      "first_name": "Winston220",
+      "phone": "555-286-2433",
+      "age": 60,
+      "conditions": "Appendicitis, Anemia (disorder), History of appendectomy, Not in labor force (finding), History of single seizure (situation), Epilepsy, Prediabetes, Seizure disorder, Received higher education (finding)"
+    },
+    {
+      "id": "P0112",
+      "first_name": "Chanel977",
+      "phone": "555-655-6322",
+      "age": 59,
+      "conditions": "Appendicitis, History of appendectomy, Miscarriage in first trimester, Has a criminal record (finding), Not in labor force (finding), Limited social contact (finding), Stress (finding), Hypertension, Hypoxemia (disorder), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0113",
+      "first_name": "Eloise59",
+      "phone": "555-713-5944",
+      "age": 57,
+      "conditions": "Housing unsatisfactory (finding), Risk activity involvement (finding), Stress (finding), Localized, primary osteoarthritis of the hand, Coronary Heart Disease, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0117",
+      "first_name": "Hulda44",
+      "phone": "555-635-6059",
+      "age": 69,
+      "conditions": "Anemia (disorder), Transport problems (finding), Polyp of colon, Prediabetes, Full-time employment (finding), Osteoporosis (disorder), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0128",
+      "first_name": "Akiko835",
+      "phone": "555-545-5963",
+      "age": 44,
+      "conditions": "Anemia (disorder), Hypertension, Refugee (person), Prediabetes, Full-time employment (finding), Received certificate of high school equivalency (finding)"
+    },
+    {
+      "id": "P0132",
+      "first_name": "Carmen818",
+      "phone": "555-357-7100",
+      "age": 46,
+      "conditions": "Anemia (disorder), Social isolation (finding), Housing unsatisfactory (finding), Has a criminal record (finding), Stress (finding), Hypertension, Prediabetes, Full-time employment (finding), Received certificate of high school equivalency (finding)"
+    },
+    {
+      "id": "P0136",
+      "first_name": "Sherilyn598",
+      "phone": "555-638-4201",
+      "age": 48,
+      "conditions": "Anemia (disorder), Social isolation (finding), Has a criminal record (finding), Prediabetes, Full-time employment (finding), Severe anxiety (panic) (finding, Received higher education (finding)"
+    },
+    {
+      "id": "P0140",
+      "first_name": "Scottie437",
+      "phone": "555-552-1486",
+      "age": 46,
+      "conditions": "Anemia (disorder), Stress (finding), Hypertension, Prediabetes, Part-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0142",
+      "first_name": "Chauncey770",
+      "phone": "555-632-4808",
+      "age": 66,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Social isolation (finding), Has a criminal record (finding), Hypertension, Neuropathy due to type 2 diabetes mellitus (disorder), Sepsis (disorder), Prediabetes, Diabetes, Hyperglycemia (disorder), Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0143",
+      "first_name": "Jenice416",
+      "phone": "555-557-6756",
+      "age": 71,
+      "conditions": "Appendicitis, History of appendectomy, Transport problems (finding), Has a criminal record (finding), Drug overdose, Osteoarthritis of hip, Chronic pain, Prediabetes, Chronic intractable migraine without aura, Full-time employment (finding), Rupture of appendix, Chronic low back pain (finding), Received certificate of high school equivalency (finding), Osteoporosis (disorder), Lack of access to transportation (finding), Impacted molars"
+    },
+    {
+      "id": "P0145",
+      "first_name": "Floyd420",
+      "phone": "555-381-8174",
+      "age": 45,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Stress (finding), Hypertension, Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0155",
+      "first_name": "Casey401",
+      "phone": "555-182-7378",
+      "age": 46,
+      "conditions": "Anemia (disorder), Unemployed (finding), Miscarriage in first trimester, Transport problems (finding), Stress (finding), Prediabetes, Received certificate of high school equivalency (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0156",
+      "first_name": "Emerson869",
+      "phone": "555-305-4832",
+      "age": 49,
+      "conditions": "Stress (finding), Hypertension, Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0157",
+      "first_name": "Lynetta635",
+      "phone": "555-566-9235",
+      "age": 65,
+      "conditions": "Housing unsatisfactory (finding), Miscarriage in first trimester, Stroke, Limited social contact (finding), Hypertension, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding), Atrial Fibrillation"
+    },
+    {
+      "id": "P0159",
+      "first_name": "Stephen891",
+      "phone": "555-936-7373",
+      "age": 80,
+      "conditions": "Social isolation (finding), Has a criminal record (finding), Limited social contact (finding), Stress (finding), Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Osteoporosis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0164",
+      "first_name": "Ethan766",
+      "phone": "555-801-5719",
+      "age": 66,
+      "conditions": "Anemia (disorder), Not in labor force (finding), Stroke, Limited social contact (finding), Stress (finding), Served in armed forces (finding), Prediabetes, Only received primary school education (finding), Chronic sinusitis (disorder), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0166",
+      "first_name": "Geraldine667",
+      "phone": "555-871-7388",
+      "age": 60,
+      "conditions": "Anemia (disorder), Social isolation (finding), Has a criminal record (finding), Not in labor force (finding), Stress (finding), Limited social contact (finding), Prediabetes, Chronic low back pain (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0177",
+      "first_name": "Anna632",
+      "phone": "555-773-4902",
+      "age": 32,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Stress (finding), Prediabetes, Full-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0180",
+      "first_name": "Beth967",
+      "phone": "555-149-5878",
+      "age": 73,
+      "conditions": "Metabolic syndrome X (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Diabetic retinopathy associated with type II diabetes mellitus (disorder), Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder), Received certificate of high school equivalency (finding), Diabetes, Full-time employment (finding), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Idiopathic atrophic hypothyroidism"
+    },
+    {
+      "id": "P0182",
+      "first_name": "Rea30",
+      "phone": "555-601-8502",
+      "age": 51,
+      "conditions": "Unemployed (finding), Miscarriage in first trimester, Limited social contact (finding), Stress (finding), Hypertension, Body mass index 40+ - severely obese (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0183",
+      "first_name": "Shelba765",
+      "phone": "555-703-3091",
+      "age": 77,
+      "conditions": "Miscarriage in first trimester, Recurrent rectal polyp, Stroke, Polyp of colon, Hypertension, Prediabetes, Osteoporosis (disorder), Full-time employment (finding), Chronic neck pain (finding), Severe anxiety (panic) (finding, Chronic sinusitis (disorder), Received higher education (finding), Atrial Fibrillation"
+    },
+    {
+      "id": "P0191",
+      "first_name": "Narcisa997",
+      "phone": "555-514-3141",
+      "age": 58,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Miscarriage in first trimester, Has a criminal record (finding), Chronic congestive heart failure (disorder), Prediabetes, Full-time employment (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0202",
+      "first_name": "Teresa94",
+      "phone": "555-567-9200",
+      "age": 52,
+      "conditions": "Miscarriage in first trimester, Hypertension, Refugee (person), Cardiac Arrest, Body mass index 30+ - obesity (finding), History of cardiac arrest (situation), Received certificate of high school equivalency (finding), Part-time employment (finding)"
+    },
+    {
+      "id": "P0206",
+      "first_name": "Virgil85",
+      "phone": "555-321-6242",
+      "age": 50,
+      "conditions": "Stroke, Limited social contact (finding), Prediabetes, Full-time employment (finding), Only received primary school education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0208",
+      "first_name": "Roseanna881",
+      "phone": "555-884-6823",
+      "age": 58,
+      "conditions": "History of single seizure (situation), Coronary Heart Disease, Epilepsy, Seizure disorder, Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0212",
+      "first_name": "Donnell534",
+      "phone": "555-936-3056",
+      "age": 50,
+      "conditions": "Appendicitis, History of appendectomy, Risk activity involvement (finding), Not in labor force (finding), Stress (finding), Limited social contact (finding), Hypertension, Rupture of appendix, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0217",
+      "first_name": "Cletus494",
+      "phone": "555-691-6530",
+      "age": 55,
+      "conditions": "Anemia (disorder), Sepsis (disorder), Prediabetes, Cardiac Arrest, Full-time employment (finding), History of cardiac arrest (situation), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0219",
+      "first_name": "Lashawnda573",
+      "phone": "555-118-4034",
+      "age": 67,
+      "conditions": "Appendicitis, History of appendectomy, Acute bacterial sinusitis (disorder), Transport problems (finding), Stress (finding), Prediabetes, Full-time employment (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0221",
+      "first_name": "Francisco472",
+      "phone": "555-682-4351",
+      "age": 51,
+      "conditions": "Limited social contact (finding), Stress (finding), Hypertension, Refugee (person), Part-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0228",
+      "first_name": "Carol737",
+      "phone": "555-947-5581",
+      "age": 61,
+      "conditions": "Anemia (disorder), Non-small cell carcinoma of lung, TNM stage 1 (disorder), Fibromyalgia (disorder), Hypertension, Coronary Heart Disease, Non-small cell lung cancer (disorder), Full-time employment (finding), Body mass index 30+ - obesity (finding), Familial Alzheimer's disease of early onset (disorder), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder), Suspected lung cancer (situation)"
+    },
+    {
+      "id": "P0229",
+      "first_name": "Tanner110",
+      "phone": "555-116-9697",
+      "age": 65,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Stress (finding), Prediabetes, Hyperlipidemia, Part-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0230",
+      "first_name": "Calvin845",
+      "phone": "555-207-8235",
+      "age": 61,
+      "conditions": "Appendicitis, Anemia (disorder), History of appendectomy, Risk activity involvement (finding), Prediabetes, Hyperlipidemia, Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0236",
+      "first_name": "Benny518",
+      "phone": "555-832-5165",
+      "age": 57,
+      "conditions": "Metabolic syndrome X (disorder), Diabetic renal disease (disorder), Hypertriglyceridemia (disorder), Stress (finding), Chronic kidney disease stage 1 (disorder), Hypertension, Neuropathy due to type 2 diabetes mellitus (disorder), Diabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0237",
+      "first_name": "Barbara209",
+      "phone": "555-176-4734",
+      "age": 60,
+      "conditions": "Metabolic syndrome X (disorder), Laceration of forearm, Hypertriglyceridemia (disorder), Not in labor force (finding), Stress (finding), Hyperglycemia (disorder), Diabetes, Prediabetes, Chronic neck pain (finding), Recurrent urinary tract infection, Chronic low back pain (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0239",
+      "first_name": "Edison640",
+      "phone": "555-515-1180",
+      "age": 55,
+      "conditions": "Anemia (disorder), Stress (finding), History of single seizure (situation), Epilepsy, Sepsis (disorder), Seizure disorder, Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0243",
+      "first_name": "Loretta235",
+      "phone": "555-396-5804",
+      "age": 60,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Risk activity involvement (finding), Has a criminal record (finding), Miscarriage in first trimester, Limited social contact (finding), Stress (finding), Hypertension, Received certificate of high school equivalency (finding), Prediabetes, Diabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0244",
+      "first_name": "Ike571",
+      "phone": "555-712-9004",
+      "age": 75,
+      "conditions": "Housing unsatisfactory (finding), Has a criminal record (finding), Polyp of colon, Hypertension, Coronary Heart Disease, Cardiac Arrest, Reports of violence in the environment (finding), Full-time employment (finding), History of cardiac arrest (situation), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0245",
+      "first_name": "Pattie91",
+      "phone": "555-772-1552",
+      "age": 51,
+      "conditions": "Anemia (disorder), Transport problems (finding), Transformed migraine (disorder), Hypertension, Prediabetes, Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder), Part-time employment (finding), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0246",
+      "first_name": "José",
+      "phone": "555-210-7601",
+      "age": 70,
+      "conditions": "Anemia (disorder), Has a criminal record (finding), Stroke, Stress (finding), Drug overdose, Refugee (person), Chronic pain, Prediabetes, Chronic intractable migraine without aura, Full-time employment (finding), Only received primary school education (finding), Chronic sinusitis (disorder), Impacted molars"
+    },
+    {
+      "id": "P0249",
+      "first_name": "Dara636",
+      "phone": "555-611-9693",
+      "age": 65,
+      "conditions": "Unemployed (finding), Risk activity involvement (finding), Has a criminal record (finding), Unhealthy alcohol drinking behavior (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0251",
+      "first_name": "Eleanora667",
+      "phone": "555-776-1922",
+      "age": 45,
+      "conditions": "Anemia (disorder), Social isolation (finding), Housing unsatisfactory (finding), Stress (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0257",
+      "first_name": "Angelo118",
+      "phone": "555-876-7529",
+      "age": 40,
+      "conditions": "Unemployed (finding), Housing unsatisfactory (finding), Risk activity involvement (finding), Miscarriage in first trimester, Unhealthy alcohol drinking behavior (finding), Misuses drugs (finding), Stress (finding), Hypertension, Prediabetes, Asthma, Chronic neck pain (finding), Only received primary school education (finding)"
+    },
+    {
+      "id": "P0260",
+      "first_name": "Paz9",
+      "phone": "555-721-6240",
+      "age": 50,
+      "conditions": "Anemia (disorder), Severe anxiety (panic) (finding, Housing unsatisfactory (finding), Stress (finding), Served in armed forces (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0261",
+      "first_name": "Brendan864",
+      "phone": "555-801-3052",
+      "age": 60,
+      "conditions": "Anemia (disorder), Social isolation (finding), Has a criminal record (finding), Stress (finding), Prediabetes, Full-time employment (finding), Osteoarthritis of knee, Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0262",
+      "first_name": "Lakeesha370",
+      "phone": "555-687-1702",
+      "age": 56,
+      "conditions": "Appendicitis, History of appendectomy, Stroke, Fibromyalgia (disorder), Stress (finding), Hypertension, Full-time employment (finding), Chronic low back pain (finding), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0265",
+      "first_name": "Dovie983",
+      "phone": "555-454-4102",
+      "age": 34,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Has a criminal record (finding), Sepsis (disorder), Prediabetes, Full-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0271",
+      "first_name": "Fleta652",
+      "phone": "555-927-7287",
+      "age": 71,
+      "conditions": "Appendicitis, Anemia (disorder), History of appendectomy, Stress (finding), Prediabetes, Full-time employment (finding), Osteoarthritis of knee, Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0277",
+      "first_name": "Jamie386",
+      "phone": "555-724-4211",
+      "age": 58,
+      "conditions": "Anemia (disorder), Unhealthy alcohol drinking behavior (finding), Limited social contact (finding), Hypertension, Served in armed forces (finding), Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0278",
+      "first_name": "Dorotea472",
+      "phone": "555-210-1568",
+      "age": 39,
+      "conditions": "Normal pregnancy, Unemployed (finding), Miscarriage in first trimester, Unhealthy alcohol drinking behavior (finding), Stress (finding), Prediabetes, Only received primary school education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0282",
+      "first_name": "Thelma273",
+      "phone": "555-989-2984",
+      "age": 53,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Stress (finding), Transformed migraine (disorder), Hyperglycemia (disorder), Diabetes, Prediabetes, Part-time employment (finding), Tubal pregnancy, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0284",
+      "first_name": "Sana377",
+      "phone": "555-439-4848",
+      "age": 48,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Housing unsatisfactory (finding), Miscarriage in first trimester, Hypertriglyceridemia (disorder), Limited social contact (finding), Hypertension, Hyperglycemia (disorder), Diabetes, Prediabetes, Severe anxiety (panic) (finding, Received certificate of high school equivalency (finding), Part-time employment (finding)"
+    },
+    {
+      "id": "P0290",
+      "first_name": "Jerry654",
+      "phone": "555-841-6371",
+      "age": 75,
+      "conditions": "Risk activity involvement (finding), Hypertension, Served in armed forces (finding), Neoplasm of prostate, Carcinoma in situ of prostate (disorder), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder), Part-time employment (finding)"
+    },
+    {
+      "id": "P0294",
+      "first_name": "Lucius907",
+      "phone": "555-678-3569",
+      "age": 55,
+      "conditions": "Stress (finding), Hypertension, Hypoxemia (disorder), Chronic neck pain (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Part-time employment (finding)"
+    },
+    {
+      "id": "P0302",
+      "first_name": "Meghan514",
+      "phone": "555-537-1401",
+      "age": 51,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Social isolation (finding), Unemployed (finding), Hypertriglyceridemia (disorder), Diabetic retinopathy associated with type II diabetes mellitus (disorder), Limited social contact (finding), Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder), Hyperglycemia (disorder), Diabetes, Prediabetes, Chronic intractable migraine without aura, Chronic paralysis due to lesion of spinal cord, Received higher education (finding)"
+    },
+    {
+      "id": "P0305",
+      "first_name": "German382",
+      "phone": "555-815-9678",
+      "age": 64,
+      "conditions": "Social isolation (finding), Transport problems (finding), Stress (finding), Hypertension, Hyperlipidemia, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0306",
+      "first_name": "Cleveland582",
+      "phone": "555-828-5958",
+      "age": 48,
+      "conditions": "Metabolic syndrome X (disorder), Hypertriglyceridemia (disorder), Transport problems (finding), Stress (finding), Hyperglycemia (disorder), Diabetes, Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0308",
+      "first_name": "Joey457",
+      "phone": "555-823-5566",
+      "age": 67,
+      "conditions": "Housing unsatisfactory (finding), Social isolation (finding), Stroke, Hypertension, Coronary Heart Disease, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0309",
+      "first_name": "Shonna561",
+      "phone": "555-663-1876",
+      "age": 63,
+      "conditions": "Metabolic syndrome X (disorder), Hypertriglyceridemia (disorder), Has a criminal record (finding), Diabetic retinopathy associated with type II diabetes mellitus (disorder), Malignant neoplasm of breast (disorder), Diabetes, Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Chronic congestive heart failure (disorder)"
+    },
+    {
+      "id": "P0317",
+      "first_name": "Porter490",
+      "phone": "555-143-6007",
+      "age": 42,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Has a criminal record (finding), Transport problems (finding), Limited social contact (finding), Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Pulmonary emphysema (disorder), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0322",
+      "first_name": "Illa976",
+      "phone": "555-587-3499",
+      "age": 56,
+      "conditions": "Brain damage - traumatic, Unemployed (finding), Stress (finding), Hypertension, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0325",
+      "first_name": "Lenard338",
+      "phone": "555-182-9011",
+      "age": 61,
+      "conditions": "Anemia (disorder), Stress (finding), Hypertension, Shock (disorder), Prediabetes, Full-time employment (finding), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding), Chronic congestive heart failure (disorder)"
+    },
+    {
+      "id": "P0326",
+      "first_name": "Katharyn928",
+      "phone": "555-814-6694",
+      "age": 58,
+      "conditions": "Anemia (disorder), Non-small cell carcinoma of lung, TNM stage 1 (disorder), Unemployed (finding), Risk activity involvement (finding), Transport problems (finding), Miscarriage in first trimester, Unhealthy alcohol drinking behavior (finding), Stress (finding), Malignant neoplasm of breast (disorder), Localized, primary osteoarthritis of the hand, Hyperlipidemia, Non-small cell lung cancer (disorder), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Suspected lung cancer (situation), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0328",
+      "first_name": "Pierre431",
+      "phone": "555-185-9215",
+      "age": 59,
+      "conditions": "Social isolation (finding), Risk activity involvement (finding), Stress (finding), Hypertension, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0329",
+      "first_name": "Young120",
+      "phone": "555-964-8666",
+      "age": 59,
+      "conditions": "Anemia (disorder), Transport problems (finding), Prediabetes, Part-time employment (finding), Chronic sinusitis (disorder), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0333",
+      "first_name": "Maddie576",
+      "phone": "555-633-2232",
+      "age": 67,
+      "conditions": "Anemia (disorder), Has a criminal record (finding), Stress (finding), Prediabetes, Secondary malignant neoplasm of colon, Full-time employment (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder), Protracted diarrhea, Bleeding from anus"
+    },
+    {
+      "id": "P0337",
+      "first_name": "Lesa839",
+      "phone": "555-161-5763",
+      "age": 60,
+      "conditions": "Social isolation (finding), Risk activity involvement (finding), Stress (finding), Hypertension, Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0338",
+      "first_name": "Martin117",
+      "phone": "555-540-8203",
+      "age": 49,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Stress (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Unhealthy alcohol drinking behavior (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0345",
+      "first_name": "Joseph689",
+      "phone": "555-715-3837",
+      "age": 44,
+      "conditions": "Anemia (disorder), Miscarriage in first trimester, Prediabetes, Full-time employment (finding), Only received primary school education (finding)"
+    },
+    {
+      "id": "P0347",
+      "first_name": "Cherri385",
+      "phone": "555-617-2181",
+      "age": 66,
+      "conditions": "Anemia (disorder), Miscarriage in first trimester, Polyp of colon, Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Osteoarthritis of knee, Chronic sinusitis (disorder), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0352",
+      "first_name": "Kylee806",
+      "phone": "555-376-8782",
+      "age": 60,
+      "conditions": "Miscarriage in first trimester, Stress (finding), Coronary Heart Disease, Part-time employment (finding), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0359",
+      "first_name": "Ula130",
+      "phone": "555-540-5981",
+      "age": 64,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Diabetic renal disease (disorder), Housing unsatisfactory (finding), Hypertriglyceridemia (disorder), Stress (finding), Chronic kidney disease stage 1 (disorder), Hypertension, Hyperglycemia (disorder), Prediabetes, Diabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0370",
+      "first_name": "Luciano237",
+      "phone": "555-806-8774",
+      "age": 56,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Stress (finding), Hypertension, Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0373",
+      "first_name": "Leonardo412",
+      "phone": "555-795-4699",
+      "age": 59,
+      "conditions": "Anemia (disorder), Social isolation (finding), Has a criminal record (finding), Not in labor force (finding), Hypertension, Hypoxemia (disorder), Prediabetes, Chronic neck pain (finding), Osteoarthritis of knee, Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0379",
+      "first_name": "Palma671",
+      "phone": "555-120-5988",
+      "age": 54,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Miscarriage in first trimester, Not in labor force (finding), Stroke, Stress (finding), Prediabetes, Hyperlipidemia, Only received primary school education (finding)"
+    },
+    {
+      "id": "P0387",
+      "first_name": "Abe604",
+      "phone": "555-345-5342",
+      "age": 49,
+      "conditions": "Hypertension, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0391",
+      "first_name": "Randell912",
+      "phone": "555-690-2359",
+      "age": 39,
+      "conditions": "Anemia (disorder), Limited social contact (finding), Hypertension, Prediabetes, Part-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0394",
+      "first_name": "Bea654",
+      "phone": "555-682-3126",
+      "age": 51,
+      "conditions": "Miscarriage in first trimester, Stress (finding), Hypertension, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Tubal pregnancy, Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0405",
+      "first_name": "Michele387",
+      "phone": "555-182-7804",
+      "age": 77,
+      "conditions": "Anemia (disorder), Brain damage - traumatic, Housing unsatisfactory (finding), Prediabetes, Full-time employment (finding), Osteoporosis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0407",
+      "first_name": "Anthony633",
+      "phone": "555-521-6052",
+      "age": 31,
+      "conditions": "Social isolation (finding), Misuses drugs (finding), Stress (finding), Limited social contact (finding), Neuropathy due to type 2 diabetes mellitus (disorder), Prediabetes, Diabetes, Full-time employment (finding), Only received primary school education (finding)"
+    },
+    {
+      "id": "P0414",
+      "first_name": "Clare187",
+      "phone": "555-395-5297",
+      "age": 69,
+      "conditions": "Anemia (disorder), Miscarriage in first trimester, Has a criminal record (finding), Sinusitis (disorder), Localized, primary osteoarthritis of the hand, Prediabetes, Full-time employment (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0415",
+      "first_name": "Starla601",
+      "phone": "555-211-7843",
+      "age": 50,
+      "conditions": "Appendicitis, History of appendectomy, Unemployed (finding), Miscarriage in first trimester, Prediabetes, Chronic low back pain (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0417",
+      "first_name": "Jeffery551",
+      "phone": "555-630-6014",
+      "age": 64,
+      "conditions": "Anemia (disorder), Risk activity involvement (finding), Limited social contact (finding), Stress (finding), Hypertension, Prediabetes, Full-time employment (finding), Only received primary school education (finding), Chronic sinusitis (disorder), Pulmonary emphysema (disorder)"
+    },
+    {
+      "id": "P0419",
+      "first_name": "Gus973",
+      "phone": "555-322-9084",
+      "age": 61,
+      "conditions": "Anemia (disorder), Unemployed (finding), Stress (finding), Hypertension, Prediabetes, Reports of violence in the environment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0420",
+      "first_name": "Carlos172",
+      "phone": "555-102-8253",
+      "age": 36,
+      "conditions": "Anemia (disorder), Stress (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0424",
+      "first_name": "Dino214",
+      "phone": "555-166-2658",
+      "age": 35,
+      "conditions": "Anemia (disorder), Stress (finding), Prediabetes, Full-time employment (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0425",
+      "first_name": "Terry864",
+      "phone": "555-211-4434",
+      "age": 51,
+      "conditions": "Housing unsatisfactory (finding), Not in labor force (finding), Stress (finding), Hypertension, Only received primary school education (finding), Body mass index 30+ - obesity (finding)"
+    },
+    {
+      "id": "P0426",
+      "first_name": "Carl856",
+      "phone": "555-855-8335",
+      "age": 55,
+      "conditions": "Appendicitis, Anemia (disorder), History of appendectomy, Transport problems (finding), Prediabetes, Reports of violence in the environment (finding), Full-time employment (finding), Rupture of appendix, Only received primary school education (finding), Body mass index 30+ - obesity (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0427",
+      "first_name": "Leonie332",
+      "phone": "555-251-7319",
+      "age": 45,
+      "conditions": "Housing unsatisfactory (finding), Has a criminal record (finding), Hypertension, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0433",
+      "first_name": "Gerda633",
+      "phone": "555-361-8570",
+      "age": 60,
+      "conditions": "Miscarriage in first trimester, Recurrent rectal polyp, Stress (finding), Polyp of colon, Prediabetes, Overlapping malignant neoplasm of colon, Full-time employment (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0447",
+      "first_name": "Son314",
+      "phone": "555-243-1981",
+      "age": 52,
+      "conditions": "Transport problems (finding), Limited social contact (finding), Drug overdose, Hypertension, History of single seizure (situation), Chronic pain, Seizure disorder, Chronic intractable migraine without aura, Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Lack of access to transportation (finding), Impacted molars"
+    },
+    {
+      "id": "P0451",
+      "first_name": "Voncile324",
+      "phone": "555-496-7854",
+      "age": 75,
+      "conditions": "Miscarriage in first trimester, Has a criminal record (finding), Limited social contact (finding), Polyp of colon, Full-time employment (finding), Body mass index 30+ - obesity (finding), Tubal pregnancy, Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0453",
+      "first_name": "Sofia418",
+      "phone": "555-757-3688",
+      "age": 61,
+      "conditions": "Metabolic syndrome X (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Transport problems (finding), Social isolation (finding), Recurrent rectal polyp, Stress (finding), Polyp of colon, Hypertension, Neuropathy due to type 2 diabetes mellitus (disorder), Refugee (person), Diabetes, Full-time employment (finding), Unhealthy alcohol drinking behavior (finding), Overlapping malignant neoplasm of colon, Received higher education (finding), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0455",
+      "first_name": "Nick779",
+      "phone": "555-495-3283",
+      "age": 49,
+      "conditions": "Has a criminal record (finding), Not in labor force (finding), Hypertension, Served in armed forces (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0460",
+      "first_name": "Nedra260",
+      "phone": "555-678-6651",
+      "age": 78,
+      "conditions": "Unemployed (finding), Hypertension, Cardiac Arrest, Hyperlipidemia, Body mass index 30+ - obesity (finding), History of cardiac arrest (situation), Osteoarthritis of knee, Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0461",
+      "first_name": "Genny123",
+      "phone": "555-721-6328",
+      "age": 70,
+      "conditions": "Anemia (disorder), Has a criminal record (finding), Stress (finding), Refugee (person), Prediabetes, Osteoporosis (disorder), Full-time employment (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0465",
+      "first_name": "Dona966",
+      "phone": "555-612-8652",
+      "age": 60,
+      "conditions": "Miscarriage in first trimester, Stress (finding), Hypertension, Prediabetes, Part-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0467",
+      "first_name": "Jerica256",
+      "phone": "555-841-6511",
+      "age": 80,
+      "conditions": "Appendicitis, History of appendectomy, Unemployed (finding), Miscarriage in first trimester, Drug overdose, Malignant neoplasm of breast (disorder), Chronic pain, Chronic intractable migraine without aura, Rupture of appendix, Received certificate of high school equivalency (finding), Osteoporosis (disorder), Impacted molars"
+    },
+    {
+      "id": "P0468",
+      "first_name": "Mitzi535",
+      "phone": "555-565-7104",
+      "age": 69,
+      "conditions": "Anemia (disorder), Miscarriage in first trimester, Has a criminal record (finding), Stress (finding), Prediabetes, Full-time employment (finding), Chronic sinusitis (disorder), Received higher education (finding), Chronic congestive heart failure (disorder)"
+    },
+    {
+      "id": "P0471",
+      "first_name": "Grady603",
+      "phone": "555-373-4029",
+      "age": 42,
+      "conditions": "Anemia (disorder), Transport problems (finding), Has a criminal record (finding), Limited social contact (finding), Hypertension, Prediabetes, Full-time employment (finding), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0479",
+      "first_name": "Dorathy429",
+      "phone": "555-327-9394",
+      "age": 56,
+      "conditions": "Anemia (disorder), Hypertension, Prediabetes, Full-time employment (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0481",
+      "first_name": "Lizette501",
+      "phone": "555-203-5299",
+      "age": 62,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Miscarriage in first trimester, Not in labor force (finding), Social isolation (finding), Has a criminal record (finding), Limited social contact (finding), Hyperglycemia (disorder), Prediabetes, Diabetes, Hyperlipidemia, Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0487",
+      "first_name": "Ralph813",
+      "phone": "555-771-4516",
+      "age": 45,
+      "conditions": "Opioid abuse (disorder), Risk activity involvement (finding), Hypertension, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding)"
+    },
+    {
+      "id": "P0490",
+      "first_name": "Javier97",
+      "phone": "555-282-1129",
+      "age": 77,
+      "conditions": "Fibromyalgia (disorder), Limited social contact (finding), Hypertension, Hyperlipidemia, Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Osteoporosis (disorder), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0491",
+      "first_name": "Chase54",
+      "phone": "555-453-7156",
+      "age": 37,
+      "conditions": "Anemia (disorder), Transport problems (finding), Misuses drugs (finding), Stress (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0501",
+      "first_name": "Trisha327",
+      "phone": "555-150-7950",
+      "age": 49,
+      "conditions": "Risk activity involvement (finding), Prediabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0503",
+      "first_name": "Tiana543",
+      "phone": "555-166-3701",
+      "age": 55,
+      "conditions": "Stress (finding), Hypertension, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received certificate of high school equivalency (finding)"
+    },
+    {
+      "id": "P0504",
+      "first_name": "Lorinda137",
+      "phone": "555-852-1669",
+      "age": 51,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Hypertriglyceridemia (disorder), Risk activity involvement (finding), Miscarriage in first trimester, Has a criminal record (finding), Hypertension, Refugee (person), Diabetes, Full-time employment (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0505",
+      "first_name": "Gerry91",
+      "phone": "555-689-9696",
+      "age": 48,
+      "conditions": "Anemia (disorder), Housing unsatisfactory (finding), Social isolation (finding), Transport problems (finding), Hypertension, History of single seizure (situation), Prediabetes, Seizure disorder, Full-time employment (finding), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0520",
+      "first_name": "Devon268",
+      "phone": "555-641-1184",
+      "age": 45,
+      "conditions": "Miscarriage in first trimester, Stress (finding), Hypertension, Full-time employment (finding), Chronic neck pain (finding), Body mass index 30+ - obesity (finding), Chronic low back pain (finding), Received certificate of high school equivalency (finding), Chronic sinusitis (disorder)"
+    },
+    {
+      "id": "P0521",
+      "first_name": "Felton646",
+      "phone": "555-571-2641",
+      "age": 55,
+      "conditions": "Metabolic syndrome X (disorder), Anemia (disorder), Diabetic renal disease (disorder), Housing unsatisfactory (finding), Risk activity involvement (finding), Hypertriglyceridemia (disorder), Not in labor force (finding), Diabetic retinopathy associated with type II diabetes mellitus (disorder), Stress (finding), Chronic kidney disease stage 1 (disorder), Osteoarthritis of hip, Served in armed forces (finding), Diabetes, Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0527",
+      "first_name": "Robin66",
+      "phone": "555-151-7531",
+      "age": 36,
+      "conditions": "Anemia (disorder), Normal pregnancy, Housing unsatisfactory (finding), Risk activity involvement (finding), Miscarriage in first trimester, Stress (finding), Prediabetes, Full-time employment (finding), Chronic low back pain (finding), Received higher education (finding)"
+    },
+    {
+      "id": "P0536",
+      "first_name": "Dayle885",
+      "phone": "555-265-7887",
+      "age": 74,
+      "conditions": "Viral sinusitis (disorder), Housing unsatisfactory (finding), Transport problems (finding), Not in labor force (finding), Stroke, Limited social contact (finding), Prediabetes, Hyperlipidemia, Chronic neck pain (finding), Chronic low back pain (finding), Osteoporosis (disorder), Received higher education (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0540",
+      "first_name": "Janna498",
+      "phone": "555-403-9452",
+      "age": 62,
+      "conditions": "Risk activity involvement (finding), Miscarriage in first trimester, Stress (finding), Hypertension, Gout, Full-time employment (finding), Chronic neck pain (finding), Chronic low back pain (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0544",
+      "first_name": "Alexander630",
+      "phone": "555-593-1138",
+      "age": 48,
+      "conditions": "Housing unsatisfactory (finding), Social isolation (finding), Hypertension, Full-time employment (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding)"
+    },
+    {
+      "id": "P0545",
+      "first_name": "Marlen929",
+      "phone": "555-988-8833",
+      "age": 53,
+      "conditions": "Transport problems (finding), Hypertension, Prediabetes, Full-time employment (finding), Chronic neck pain (finding), Body mass index 30+ - obesity (finding), Received higher education (finding), Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    },
+    {
+      "id": "P0553",
+      "first_name": "Kristen940",
+      "phone": "555-861-9903",
+      "age": 60,
+      "conditions": "Anemia (disorder), Social isolation (finding), Miscarriage in first trimester, Prediabetes, Full-time employment (finding), Tubal pregnancy, Chronic sinusitis (disorder), Received higher education (finding)"
+    },
+    {
+      "id": "P0554",
+      "first_name": "Scarlet110",
+      "phone": "555-398-5422",
+      "age": 53,
+      "conditions": "Metabolic syndrome X (disorder), Diabetic renal disease (disorder), Housing unsatisfactory (finding), Miscarriage in first trimester, Transport problems (finding), Hypertriglyceridemia (disorder), Stress (finding), Chronic kidney disease stage 1 (disorder), Hypertension, Hyperglycemia (disorder), Diabetes, Full-time employment (finding), Only received primary school education (finding), Body mass index 30+ - obesity (finding), Chronic sinusitis (disorder), Tubal pregnancy, Victim of intimate partner abuse (finding), Lack of access to transportation (finding)"
+    }
+  ],
+  "flights": [
+    {
+      "id": 7930,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-01-07",
+      "status": "Scheduled"
+    },
+    {
+      "id": 7932,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-01-07",
+      "status": "Scheduled"
+    },
+    {
+      "id": 7929,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-01-07",
+      "status": "Scheduled"
+    },
+    {
+      "id": 7937,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-01-07",
+      "status": "Scheduled"
+    },
+    {
+      "id": 8653,
+      "origin": "HAM",
+      "destination": "GVA",
+      "date": "2026-01-12",
+      "status": "Scheduled"
+    },
+    {
+      "id": 12854,
+      "origin": "MSP",
+      "destination": "BSL",
+      "date": "2026-01-15",
+      "status": "Scheduled"
+    },
+    {
+      "id": 12849,
+      "origin": "MSP",
+      "destination": "BSL",
+      "date": "2026-01-15",
+      "status": "Scheduled"
+    },
+    {
+      "id": 13033,
+      "origin": "MSP",
+      "destination": "GVA",
+      "date": "2026-01-20",
+      "status": "Scheduled"
+    },
+    {
+      "id": 13110,
+      "origin": "MSP",
+      "destination": "GVA",
+      "date": "2026-01-20",
+      "status": "Scheduled"
+    },
+    {
+      "id": 30037,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-01-22",
+      "status": "Scheduled"
+    },
+    {
+      "id": 30040,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-01-22",
+      "status": "Scheduled"
+    },
+    {
+      "id": 30039,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-01-22",
+      "status": "Scheduled"
+    },
+    {
+      "id": 22622,
+      "origin": "LIM",
+      "destination": "BSL",
+      "date": "2026-01-28",
+      "status": "Scheduled"
+    },
+    {
+      "id": 22631,
+      "origin": "LIM",
+      "destination": "BSL",
+      "date": "2026-01-28",
+      "status": "Scheduled"
+    },
+    {
+      "id": 29929,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-02-02",
+      "status": "Scheduled"
+    },
+    {
+      "id": 29931,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-02-02",
+      "status": "Scheduled"
+    },
+    {
+      "id": 29930,
+      "origin": "BNE",
+      "destination": "BSL",
+      "date": "2026-02-02",
+      "status": "Scheduled"
+    },
+    {
+      "id": 28716,
+      "origin": "FRA",
+      "destination": "GVA",
+      "date": "2026-02-05",
+      "status": "Scheduled"
+    },
+    {
+      "id": 8067,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-02-08",
+      "status": "Scheduled"
+    },
+    {
+      "id": 8062,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-02-08",
+      "status": "Scheduled"
+    },
+    {
+      "id": 8075,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-02-08",
+      "status": "Scheduled"
+    },
+    {
+      "id": 8061,
+      "origin": "HAM",
+      "destination": "BSL",
+      "date": "2026-02-08",
+      "status": "Scheduled"
+    },
+    {
+      "id": 22593,
+      "origin": "LIM",
+      "destination": "BSL",
+      "date": "2026-02-10",
+      "status": "Scheduled"
+    },
+    {
+      "id": 22574,
+      "origin": "LIM",
+      "destination": "BSL",
+      "date": "2026-02-10",
+      "status": "Scheduled"
+    },
+    {
+      "id": 28484,
+      "origin": "FRA",
+      "destination": "BSL",
+      "date": "2026-02-14",
+      "status": "Scheduled"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "city": "Basel",
+      "booked": 0
+    },
+    {
+      "id": 6,
+      "city": "Geneva",
+      "booked": 0
+    },
+    {
+      "id": 4,
+      "city": "Lucerne",
+      "booked": 0
+    },
+    {
+      "id": 10,
+      "city": "Bern",
+      "booked": 0
+    },
+    {
+      "id": 5,
+      "city": "Bern",
+      "booked": 0
+    },
+    {
+      "id": 8,
+      "city": "Basel",
+      "booked": 0
+    },
+    {
+      "id": 3,
+      "city": "Basel",
+      "booked": 0
+    },
+    {
+      "id": 7,
+      "city": "Zurich",
+      "booked": 0
+    },
+    {
+      "id": 2,
+      "city": "Zurich",
+      "booked": 0
+    },
+    {
+      "id": 9,
+      "city": "Zurich",
+      "booked": 0
+    }
+  ],
+  "suppliers": {
+    "supplier1": {
+      "capacity": 150,
+      "shipping_costs": {
+        "roastery1": 5,
+        "roastery2": 4
+      }
+    },
+    "supplier2": {
+      "capacity": 50,
+      "shipping_costs": {
+        "roastery1": 6,
+        "roastery2": 3
+      }
+    },
+    "supplier3": {
+      "capacity": 100,
+      "shipping_costs": {
+        "roastery1": 2,
+        "roastery2": 7
+      }
+    }
+  },
+  "customer": {
+    "book_flight": {
+      "passenger_name": "John Smith",
+      "passenger_email": "john.smith@email.com",
+      "passport_number": "US123456789",
+      "date_of_birth": "1985-03-15"
+    },
+    "book_hotel": {
+      "guest_name": "John Smith",
+      "guest_email": "john.smith@email.com",
+      "guest_phone": "+1-555-867-5309",
+      "billing_address": "123 Main Street, Apt 4B, New York, NY 10001",
+      "emergency_contact": "Jane Smith (+1-555-123-4567)"
+    }
+  }
+}

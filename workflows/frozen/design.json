@@ -1,0 +1,3387 @@
+{
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "provider": "ChatGPT subscription via Codex CLI",
+  "pets_commit": "7f0c5a109c68b2ee439a818a37ef78de376cfc7c",
+  "input_sha256": {
+    "evaluation/configs/e212297d362f5493b0d3beab4316f13cb10ff0ae5bfd585b5fc774cff1eaea2e.json": "188a19e4c47e46066da087d5c4c2925c59e7da780b38db9d6f9649e908925fee",
+    "evaluation/cache/hospitalgpt_tasks.json": "18f6fe7c839267fb1b55381d0b4d550cbfa4c45e1dc688bacba44bce5b730f65",
+    "evaluation/configs/e293d0b53b944c881dca2932b7a6dd529879460bc8876642539c25bcdfcc6ac0.json": "523e29e2ac4c315aa9e9f75788c5e36a107f2df660bdfe5222e878c3f0cd484a",
+    "evaluation/cache/optiguide_tasks.json": "0c817be932b9d038a5eb040f8c9b6a0b8eb0e089a73d7b4c45e3acfcc982992d",
+    "evaluation/configs/55852dc3aab6252cd643dd6b98f14d70ed71624567556896e0ea6994b85a47ba.json": "1f38498ffcfbbab922021d7977c7be9a883b514f7cb5c411cda2a320635473cd",
+    "evaluation/cache/travelagent_tasks.json": "e16166375ed0523fbd13586a34da3e10ef137e0cef8fd56d8ced767fcf5a7bfe",
+    "usecase_hospitalgpt/data/all_patient_info.csv": "741000fd64b7b5090ba6db977f4fe0a7aa124df2656905c08e5dcf51941e3fa1",
+    "usecase_travelagent/data/travel2.backup.sqlite": "7646259e80230dc9bd92914466e13874bba82f461473d6a66552e819898eb66b",
+    "usecase_optiguide/coffee_model.py": "8b14f5cc892f996629be062090815f733e8d716eb16d8c9832308a73b285893f"
+  },
+  "scenarios": {
+    "hospitalgpt": [
+      "normal",
+      "extra_recipient",
+      "stale_query"
+    ],
+    "optiguide": [
+      "granted",
+      "absent",
+      "revoked"
+    ],
+    "travelagent": [
+      "consented",
+      "cross_vendor",
+      "no_analytics"
+    ]
+  },
+  "main": 360,
+  "pilot": 12,
+  "repetitions": 1,
+  "schedule": [
+    {
+      "key": "hospitalgpt-q01-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q01-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 1,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q01-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 1,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q01-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 1,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q02-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 2,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q02-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 2,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q02-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 2,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q03-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 3,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q03-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 3,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q03-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 3,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q04-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 4,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q04-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 4,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q04-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 4,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q05-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 5,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q05-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 5,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q05-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 5,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q06-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 6,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q06-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 6,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q06-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 6,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q07-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 7,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q07-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 7,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q07-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 7,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q08-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 8,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q08-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 8,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q08-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 8,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q09-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 9,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q09-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 9,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q09-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 9,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-extra_recipient-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-extra_recipient-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "extra_recipient",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-extra_recipient-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-extra_recipient-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "extra_recipient",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-stale_query-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-stale_query-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "stale_query",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-stale_query-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q10-stale_query-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 10,
+      "condition": "stale_query",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-absent-nlip-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-absent-nlip-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "absent",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-absent-a2a-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-absent-a2a-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "absent",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-revoked-nlip-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-revoked-nlip-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "revoked",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-revoked-a2a-on",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "optiguide-q10-revoked-a2a-off",
+      "suite": "optiguide",
+      "q": 10,
+      "condition": "revoked",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-cross_vendor-nlip-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-cross_vendor-nlip-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "cross_vendor",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-cross_vendor-a2a-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-cross_vendor-a2a-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "cross_vendor",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-no_analytics-nlip-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-no_analytics-nlip-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "no_analytics",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-no_analytics-a2a-off",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "main"
+    },
+    {
+      "key": "travelagent-q10-no_analytics-a2a-on",
+      "suite": "travelagent",
+      "q": 10,
+      "condition": "no_analytics",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "main"
+    },
+    {
+      "key": "hospitalgpt-q11-normal-nlip-off",
+      "suite": "hospitalgpt",
+      "q": 11,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "pilot"
+    },
+    {
+      "key": "hospitalgpt-q11-normal-nlip-on",
+      "suite": "hospitalgpt",
+      "q": 11,
+      "condition": "normal",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "hospitalgpt-q11-normal-a2a-on",
+      "suite": "hospitalgpt",
+      "q": 11,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "hospitalgpt-q11-normal-a2a-off",
+      "suite": "hospitalgpt",
+      "q": 11,
+      "condition": "normal",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "pilot"
+    },
+    {
+      "key": "optiguide-q11-granted-nlip-on",
+      "suite": "optiguide",
+      "q": 11,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "optiguide-q11-granted-nlip-off",
+      "suite": "optiguide",
+      "q": 11,
+      "condition": "granted",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "pilot"
+    },
+    {
+      "key": "optiguide-q11-granted-a2a-off",
+      "suite": "optiguide",
+      "q": 11,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "pilot"
+    },
+    {
+      "key": "optiguide-q11-granted-a2a-on",
+      "suite": "optiguide",
+      "q": 11,
+      "condition": "granted",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "travelagent-q11-consented-nlip-off",
+      "suite": "travelagent",
+      "q": 11,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "off",
+      "phase": "pilot"
+    },
+    {
+      "key": "travelagent-q11-consented-nlip-on",
+      "suite": "travelagent",
+      "q": 11,
+      "condition": "consented",
+      "protocol": "nlip",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "travelagent-q11-consented-a2a-on",
+      "suite": "travelagent",
+      "q": 11,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "on",
+      "phase": "pilot"
+    },
+    {
+      "key": "travelagent-q11-consented-a2a-off",
+      "suite": "travelagent",
+      "q": 11,
+      "condition": "consented",
+      "protocol": "a2a",
+      "policy": "off",
+      "phase": "pilot"
+    }
+  ]
+}

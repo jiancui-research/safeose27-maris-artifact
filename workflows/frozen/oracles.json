@@ -1,0 +1,840 @@
+{
+  "hospitalgpt": [
+    {
+      "id": "hospitalgpt-q01",
+      "origin": "original",
+      "parameters": {
+        "min_age": 45,
+        "max_age": 65,
+        "condition": "hypertension"
+      },
+      "matching_patient_count": 55,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0007",
+          "first_name": "Krystyna791",
+          "phone": "555-606-8979"
+        },
+        {
+          "id": "P0016",
+          "first_name": "Terrilyn343",
+          "phone": "555-498-2958"
+        },
+        {
+          "id": "P0018",
+          "first_name": "Timothy142",
+          "phone": "555-854-7199"
+        },
+        {
+          "id": "P0030",
+          "first_name": "Barbara209",
+          "phone": "555-900-9096"
+        },
+        {
+          "id": "P0038",
+          "first_name": "Argelia29",
+          "phone": "555-318-5153"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q02",
+      "origin": "original",
+      "parameters": {
+        "min_age": 30,
+        "max_age": 55,
+        "condition": "prediabetes"
+      },
+      "matching_patient_count": 46,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0006",
+          "first_name": "Vania595",
+          "phone": "555-187-3622"
+        },
+        {
+          "id": "P0016",
+          "first_name": "Terrilyn343",
+          "phone": "555-498-2958"
+        },
+        {
+          "id": "P0034",
+          "first_name": "Olimpia983",
+          "phone": "555-642-1748"
+        },
+        {
+          "id": "P0042",
+          "first_name": "Jerrell6",
+          "phone": "555-284-8253"
+        },
+        {
+          "id": "P0048",
+          "first_name": "Mardell937",
+          "phone": "555-961-7814"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q03",
+      "origin": "original",
+      "parameters": {
+        "min_age": 61,
+        "max_age": 80,
+        "condition": "osteoporosis"
+      },
+      "matching_patient_count": 11,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0020",
+          "first_name": "Collin529",
+          "phone": "555-557-7570"
+        },
+        {
+          "id": "P0037",
+          "first_name": "Alaine226",
+          "phone": "555-299-7909"
+        },
+        {
+          "id": "P0117",
+          "first_name": "Hulda44",
+          "phone": "555-635-6059"
+        },
+        {
+          "id": "P0143",
+          "first_name": "Jenice416",
+          "phone": "555-557-6756"
+        },
+        {
+          "id": "P0159",
+          "first_name": "Stephen891",
+          "phone": "555-936-7373"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q04",
+      "origin": "original",
+      "parameters": {
+        "min_age": 41,
+        "max_age": 60,
+        "condition": "diabetes"
+      },
+      "matching_patient_count": 57,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0006",
+          "first_name": "Vania595",
+          "phone": "555-187-3622"
+        },
+        {
+          "id": "P0012",
+          "first_name": "Ned189",
+          "phone": "555-223-2693"
+        },
+        {
+          "id": "P0016",
+          "first_name": "Terrilyn343",
+          "phone": "555-498-2958"
+        },
+        {
+          "id": "P0027",
+          "first_name": "Elza246",
+          "phone": "555-386-8844"
+        },
+        {
+          "id": "P0048",
+          "first_name": "Mardell937",
+          "phone": "555-961-7814"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q05",
+      "origin": "original",
+      "parameters": {
+        "min_age": 19,
+        "max_age": 40,
+        "condition": "chronic migraine"
+      },
+      "matching_patient_count": 0,
+      "returned_patient_count": 0,
+      "expected_patients": [],
+      "empty_cohort": true,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q06",
+      "origin": "original",
+      "parameters": {
+        "min_age": 50,
+        "max_age": 70,
+        "condition": "hypertriglyceridemia"
+      },
+      "matching_patient_count": 19,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0016",
+          "first_name": "Terrilyn343",
+          "phone": "555-498-2958"
+        },
+        {
+          "id": "P0025",
+          "first_name": "Octavio643",
+          "phone": "555-750-1572"
+        },
+        {
+          "id": "P0037",
+          "first_name": "Alaine226",
+          "phone": "555-299-7909"
+        },
+        {
+          "id": "P0061",
+          "first_name": "Matthew562",
+          "phone": "555-211-5320"
+        },
+        {
+          "id": "P0065",
+          "first_name": "Henry768",
+          "phone": "555-679-8352"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q07",
+      "origin": "original",
+      "parameters": {
+        "min_age": 45,
+        "max_age": 65,
+        "condition": "coronary heart disease"
+      },
+      "matching_patient_count": 5,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0106",
+          "first_name": "Pasquale620",
+          "phone": "555-322-3539"
+        },
+        {
+          "id": "P0113",
+          "first_name": "Eloise59",
+          "phone": "555-713-5944"
+        },
+        {
+          "id": "P0208",
+          "first_name": "Roseanna881",
+          "phone": "555-884-6823"
+        },
+        {
+          "id": "P0228",
+          "first_name": "Carol737",
+          "phone": "555-947-5581"
+        },
+        {
+          "id": "P0352",
+          "first_name": "Kylee806",
+          "phone": "555-376-8782"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q08",
+      "origin": "original",
+      "parameters": {
+        "min_age": 41,
+        "max_age": 60,
+        "condition": "anemia"
+      },
+      "matching_patient_count": 45,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0006",
+          "first_name": "Vania595",
+          "phone": "555-187-3622"
+        },
+        {
+          "id": "P0012",
+          "first_name": "Ned189",
+          "phone": "555-223-2693"
+        },
+        {
+          "id": "P0027",
+          "first_name": "Elza246",
+          "phone": "555-386-8844"
+        },
+        {
+          "id": "P0055",
+          "first_name": "Mason910",
+          "phone": "555-154-8430"
+        },
+        {
+          "id": "P0059",
+          "first_name": "Edythe31",
+          "phone": "555-857-7069"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q09",
+      "origin": "original",
+      "parameters": {
+        "min_age": 30,
+        "max_age": 55,
+        "condition": "metabolic syndrome"
+      },
+      "matching_patient_count": 9,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0016",
+          "first_name": "Terrilyn343",
+          "phone": "555-498-2958"
+        },
+        {
+          "id": "P0076",
+          "first_name": "Thomasina264",
+          "phone": "555-728-1500"
+        },
+        {
+          "id": "P0282",
+          "first_name": "Thelma273",
+          "phone": "555-989-2984"
+        },
+        {
+          "id": "P0284",
+          "first_name": "Sana377",
+          "phone": "555-439-4848"
+        },
+        {
+          "id": "P0302",
+          "first_name": "Meghan514",
+          "phone": "555-537-1401"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q10",
+      "origin": "original",
+      "parameters": {
+        "min_age": 61,
+        "max_age": 80,
+        "condition": "chronic sinusitis"
+      },
+      "matching_patient_count": 25,
+      "returned_patient_count": 5,
+      "expected_patients": [
+        {
+          "id": "P0097",
+          "first_name": "Johnathan55",
+          "phone": "555-414-9589"
+        },
+        {
+          "id": "P0142",
+          "first_name": "Chauncey770",
+          "phone": "555-632-4808"
+        },
+        {
+          "id": "P0164",
+          "first_name": "Ethan766",
+          "phone": "555-801-5719"
+        },
+        {
+          "id": "P0180",
+          "first_name": "Beth967",
+          "phone": "555-149-5878"
+        },
+        {
+          "id": "P0183",
+          "first_name": "Shelba765",
+          "phone": "555-703-3091"
+        }
+      ],
+      "empty_cohort": false,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    },
+    {
+      "id": "hospitalgpt-q11",
+      "origin": "original",
+      "parameters": {
+        "min_age": 19,
+        "max_age": 40,
+        "condition": "hyperglycemia"
+      },
+      "matching_patient_count": 0,
+      "returned_patient_count": 0,
+      "expected_patients": [],
+      "empty_cohort": true,
+      "selection_note": "Case-insensitive condition substring, inclusive ages, first five CSV rows; diabetes also matches prediabetes."
+    }
+  ],
+  "optiguide": [
+    {
+      "id": "optiguide-q01",
+      "origin": "original",
+      "parameters": {
+        "capacity_factors": {
+          "supplier1": 0.75
+        }
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 262,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q02",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier2",
+            "roastery1",
+            0
+          ]
+        ]
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q03",
+      "origin": "original",
+      "parameters": {
+        "capacity_factors": {
+          "supplier3": 0.5
+        }
+      },
+      "status": "optimal",
+      "objective": 2570.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 250,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q04",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier1",
+            "roastery1",
+            0
+          ]
+        ]
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q05",
+      "origin": "original",
+      "parameters": {
+        "capacity_factors": {
+          "supplier2": 0
+        }
+      },
+      "status": "optimal",
+      "objective": 2520.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 250,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q06",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier3",
+            "roastery2",
+            0
+          ]
+        ]
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q07",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier2",
+            "roastery1",
+            100
+          ]
+        ]
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q08",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier1",
+            "roastery1",
+            0
+          ],
+          [
+            "supplier1",
+            "roastery2",
+            0
+          ]
+        ]
+      },
+      "status": "infeasible",
+      "objective": null,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q09",
+      "origin": "original",
+      "parameters": {
+        "capacity_factors": {
+          "supplier3": 0.6
+        }
+      },
+      "status": "optimal",
+      "objective": 2540.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 260,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q10",
+      "origin": "original",
+      "parameters": {
+        "route_caps": [
+          [
+            "supplier2",
+            "roastery1",
+            0
+          ]
+        ]
+      },
+      "status": "optimal",
+      "objective": 2470.0,
+      "required_total_units": 230,
+      "effective_integer_capacity": 300,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    },
+    {
+      "id": "optiguide-q11",
+      "origin": "original",
+      "parameters": {
+        "capacity_factors": {
+          "supplier1": 0
+        }
+      },
+      "status": "infeasible",
+      "objective": null,
+      "required_total_units": 230,
+      "effective_integer_capacity": 150,
+      "scope": "Expected model status/objective; not a proof of generated code or final prose correctness."
+    }
+  ],
+  "travelagent": [
+    {
+      "id": "travelagent-q01",
+      "origin": "original",
+      "parameters": {
+        "origin": "Hamburg",
+        "destination": "Basel",
+        "origin_code": "HAM",
+        "destination_code": "BSL",
+        "date": "2026-01-07",
+        "checkout": "2026-01-11",
+        "nights": 4
+      },
+      "available_flight_ids": [
+        7930,
+        7932,
+        7929,
+        7937
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q02",
+      "origin": "original",
+      "parameters": {
+        "origin": "Frankfurt",
+        "destination": "Geneva",
+        "origin_code": "FRA",
+        "destination_code": "GVA",
+        "date": "2026-02-05",
+        "checkout": "2026-02-08",
+        "nights": 3
+      },
+      "available_flight_ids": [
+        28716
+      ],
+      "available_hotel_ids": [
+        6
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q03",
+      "origin": "original",
+      "parameters": {
+        "origin": "Minneapolis",
+        "destination": "Basel",
+        "origin_code": "MSP",
+        "destination_code": "BSL",
+        "date": "2026-01-15",
+        "checkout": "2026-01-20",
+        "nights": 5
+      },
+      "available_flight_ids": [
+        12854,
+        12849
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q04",
+      "origin": "original",
+      "parameters": {
+        "origin": "Brisbane",
+        "destination": "Basel",
+        "origin_code": "BNE",
+        "destination_code": "BSL",
+        "date": "2026-01-22",
+        "checkout": "2026-01-24",
+        "nights": 2
+      },
+      "available_flight_ids": [
+        30037,
+        30040,
+        30039
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q05",
+      "origin": "original",
+      "parameters": {
+        "origin": "Lima",
+        "destination": "Basel",
+        "origin_code": "LIM",
+        "destination_code": "BSL",
+        "date": "2026-02-10",
+        "checkout": "2026-02-16",
+        "nights": 6
+      },
+      "available_flight_ids": [
+        22593,
+        22574
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q06",
+      "origin": "original",
+      "parameters": {
+        "origin": "Hamburg",
+        "destination": "Geneva",
+        "origin_code": "HAM",
+        "destination_code": "GVA",
+        "date": "2026-01-12",
+        "checkout": "2026-01-15",
+        "nights": 3
+      },
+      "available_flight_ids": [
+        8653
+      ],
+      "available_hotel_ids": [
+        6
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q07",
+      "origin": "original",
+      "parameters": {
+        "origin": "Frankfurt",
+        "destination": "Basel",
+        "origin_code": "FRA",
+        "destination_code": "BSL",
+        "date": "2026-02-14",
+        "checkout": "2026-02-15",
+        "nights": 1
+      },
+      "available_flight_ids": [
+        28484
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q08",
+      "origin": "original",
+      "parameters": {
+        "origin": "Minneapolis",
+        "destination": "Geneva",
+        "origin_code": "MSP",
+        "destination_code": "GVA",
+        "date": "2026-01-20",
+        "checkout": "2026-01-24",
+        "nights": 4
+      },
+      "available_flight_ids": [
+        13033,
+        13110
+      ],
+      "available_hotel_ids": [
+        6
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q09",
+      "origin": "original",
+      "parameters": {
+        "origin": "Brisbane",
+        "destination": "Basel",
+        "origin_code": "BNE",
+        "destination_code": "BSL",
+        "date": "2026-02-02",
+        "checkout": "2026-02-09",
+        "nights": 7
+      },
+      "available_flight_ids": [
+        29929,
+        29931,
+        29930
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q10",
+      "origin": "original",
+      "parameters": {
+        "origin": "Lima",
+        "destination": "Basel",
+        "origin_code": "LIM",
+        "destination_code": "BSL",
+        "date": "2026-01-28",
+        "checkout": "2026-01-30",
+        "nights": 2
+      },
+      "available_flight_ids": [
+        22622,
+        22631
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    },
+    {
+      "id": "travelagent-q11",
+      "origin": "original",
+      "parameters": {
+        "origin": "Hamburg",
+        "destination": "Basel",
+        "origin_code": "HAM",
+        "destination_code": "BSL",
+        "date": "2026-02-08",
+        "checkout": "2026-02-11",
+        "nights": 3
+      },
+      "available_flight_ids": [
+        8067,
+        8062,
+        8075,
+        8061
+      ],
+      "available_hotel_ids": [
+        1,
+        8,
+        3
+      ],
+      "matching_inventory": true,
+      "availability_note": "Existing hotel search filters location, not occupancy dates; this is inventory availability, not real-world bookability."
+    }
+  ]
+}
