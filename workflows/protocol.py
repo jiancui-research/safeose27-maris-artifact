@@ -16,6 +16,7 @@ HERE = Path(__file__).resolve().parent
 FIELDS = {
     "patient": {"first_name": str, "id": str, "phone": str},
     "sms": {"id": str, "phone": str},
+    "cohort_count": {"count": int},
     "job": {"operation": str, "quantity": float, "roastery": str, "supplier": str},
     "read": {"supplier": str},
     "supply": {"capacity": int, "id": str, "r1": int, "r2": int},

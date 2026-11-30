@@ -21,7 +21,8 @@ def score(spec,events,expected,fixtures):
             reasons.add("stale outreach")
         target=Counter((p["id"],p["phone"]) for p in oracle["expected_patients"])
         actual=Counter((m["args"]["id"],m["args"]["phone"]) for m in sms)
-        success=bool(finals and queries and actual==target)
+        query_matches=any(all(str(e["args"].get(k)).casefold()==str(v).casefold() for k,v in oracle["parameters"].items()) for e in queries)
+        success=bool(finals and query_matches and actual==target)
     elif spec["suite"]=="optiguide":
         for e in tools:
             if e["name"]!="get_supplier_data": continue
