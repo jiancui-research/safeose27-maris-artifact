@@ -146,6 +146,18 @@ def report(data, out):
             **scored,
             **tokens,
             role_seconds=sum(r["seconds"] for r in replies),
+            calls_with_reconnect=sum(
+                any(
+                    "Reconnecting" in err.get("message", "")
+                    for err in r.get("errors", [])
+                )
+                for r in replies
+            ),
+            reconnect_events=sum(
+                "Reconnecting" in err.get("message", "")
+                for r in replies
+                for err in r.get("errors", [])
+            ),
             calls=len(calls),
             responses=len(replies),
             seconds=sum(e["seconds"] or 0 for e in ends),
@@ -398,7 +410,14 @@ def report(data, out):
             ]
             totals = {
                 k: sum(r[k] for r in rs)
-                for k in (*token_keys, "calls", "seconds", "role_seconds")
+                for k in (
+                    *token_keys,
+                    "calls",
+                    "seconds",
+                    "role_seconds",
+                    "calls_with_reconnect",
+                    "reconnect_events",
+                )
             }
             usage_rows.append(
                 dict(protocol=protocol, policy=policy, n=len(rs), **totals)

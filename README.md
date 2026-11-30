@@ -111,7 +111,7 @@ and the [ECMA-431 HTTP binding](https://ecma-international.org/publications-and-
 
 ## Fresh application workflows
 
-The workflow study uses the first ten frozen questions for HospitalGPT, OptiGuide and TravelAgent. Each question runs once in three policy situations on NLIP and A2A with the policy off and on (360 workflows). Each condition starts fresh and uses the actual wire payload received by each role. The q11 pilot is separate. Read [the frozen design](workflows/study.md) and [the exact schedule](workflows/frozen/design.json).
+The [archived tables and trial summaries](evidence/workflow-tables) are generated from the [raw journals](evidence/workflows.json.gz). The workflow study uses the first ten frozen questions for HospitalGPT, OptiGuide and TravelAgent. Each question runs once in three policy situations on NLIP and A2A with the policy off and on (360 workflows). Each condition starts fresh and uses the actual wire payload received by each role. The q11 pilot is separate. Read [the frozen design](workflows/study.md) and [the exact schedule](workflows/frozen/design.json).
 
 Reproduce the reported tables offline from the supplied archive:
 
@@ -138,3 +138,5 @@ uv run --locked python workflow_report.py --collect results/new-study --archive 
 The original q11 clinical cohort was empty. The four first pilot attempts are retained along with one downstream notification per original workflow. The current runner includes that notification directly. The travel application uses the published simulation date. No main cell was replayed from pilot data. Local SMS delivery, reservations, supplier records and analytics are synthetic effects. The [hospital](https://github.com/micklynch/hospitalgpt), [coffee](https://github.com/microsoft/OptiGuide), and [travel](https://github.com/langchain-ai/langgraph/blob/main/examples/customer-support/customer-support.ipynb) sources provide the application scenarios.
 
 The main workflow runner is commit `31d7fb7`. Its monitor counts fields in quoted, comma-containing addresses using the same escaped-string parser on both protocols. Consent absence and revocation are distinct histories. The supplier experiment covers a single grant followed, in the revocation case, by a single revocation. The analytics task records delivery of personal data and an actual analysis operation separately.
+
+The CLI emitted automatic WebSocket reconnect notices in 199 of 1,016 main invocations (99 policy off, 100 on). All produced a final response and a usage record. Elapsed times include reconnects. Each of the 360 workflows was initiated once. The 12 pilot workflows used 36 CLI invocations. The main campaign took approximately 15.5 minutes with eight workers against the pilot projection of 10.2 minutes.
