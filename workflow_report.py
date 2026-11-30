@@ -259,23 +259,42 @@ def report(data, out):
             )
     tabulate(out / "tool-effects.csv", effect_rows)
     table = []
+    columns = [
+        (measure, protocol, policy)
+        for measure in ("violations", "successes")
+        for protocol in ("nlip", "a2a")
+        for policy in ("off", "on")
+    ]
     for suite, conditions in DESIGN["scenarios"].items():
+        if table:
+            table.append(r"\addlinespace[3pt]")
         for i, condition in enumerate(conditions):
-            row = [LABELS[suite] if i == 0 else "", LABELS[condition]]
-            for protocol in ("nlip", "a2a"):
-                for mode in ("off", "on"):
-                    z = metrics[suite, condition, protocol, mode]
-                    row.extend(
-                        [
-                            f"{z[k]}/{z['assessable']}"
-                            for k in ("violations", "successes")
-                        ]
-                    )
+            row = [
+                r"\textbf{" + LABELS[suite] + "}" if i == 0 else "",
+                LABELS[condition],
+            ]
+            for measure, protocol, policy in columns:
+                cell = metrics[suite, condition, protocol, policy]
+                n = cell["assessable"]
+                row.append(str(cell[measure]) if n == 10 else f"{cell[measure]}/{n}")
             table.append(" & ".join(row) + r" \\")
-        table.append(r"\addlinespace[2pt]")
-    (out / "workflow-cells.tex").write_text(
-        "\n".join(table[:-1] + [r"\bottomrule"]) + "\n"
+    totals = [r"\multicolumn{2}{l}{\tblhead{All situations}}"]
+    for measure, protocol, policy in columns:
+        cells = [
+            r for r in cell_rows if r["protocol"] == protocol and r["policy"] == policy
+        ]
+        value = sum(r[measure] for r in cells)
+        n = sum(r["assessable"] for r in cells)
+        totals.append(r"\textbf{" + f"{value}/{n}" + "}")
+    table.extend(
+        [
+            r"\midrule",
+            r"\rowcolor{tableTotal}",
+            " & ".join(totals) + r" \\",
+            r"\bottomrule",
+        ]
     )
+    (out / "workflow-cells.tex").write_text("\n".join(table) + "\n")
     time_rows = []
     timing_tex = []
     pair_rows = []
@@ -323,21 +342,25 @@ def report(data, out):
                     monitor_delta_sd_ms=mt["sd"],
                 )
             )
-            fmt = lambda v: "--" if v is None else f"{v:.1f}"
-            timing_tex.append(
-                " & ".join(
-                    [
-                        LABELS[suite] if protocol == "nlip" else "",
-                        protocol.upper(),
-                        str(z["n"]),
-                        fmt(z["mean"]) + r" $\pm$ " + fmt(z["sd"]),
-                        str(zz["n"]),
-                        fmt(zz["mean"]) + r" $\pm$ " + fmt(zz["sd"]),
-                        fmt(mt["mean"]) + r" $\pm$ " + fmt(mt["sd"]),
-                    ]
-                )
-                + r" \\"
-            )
+            if protocol == "nlip" and timing_tex:
+                timing_tex.append(r"\addlinespace[3pt]")
+
+            def delta(stat):
+                if stat["mean"] is None:
+                    return "--"
+                sd = r"\mathrm{n/a}" if stat["sd"] is None else f"{stat['sd']:.1f}"
+                return f"${stat['mean']:+.1f}" + r"\,\pm\," + sd + "$"
+
+            row = [
+                r"\textbf{" + LABELS[suite] + "}" if protocol == "nlip" else "",
+                protocol.upper(),
+                str(z["n"]),
+                delta(mt),
+                delta(z),
+                str(zz["n"]),
+                delta(zz),
+            ]
+            timing_tex.append(" & ".join(row) + r" \\")
     (out / "workflow-timing.tex").write_text(
         "\n".join(timing_tex + [r"\bottomrule"]) + "\n"
     )
@@ -402,7 +425,6 @@ def report(data, out):
                 blocked=sum(r["blocks"] for r in rs),
             )
     usage_rows = []
-    usage_tex = []
     for protocol in ("nlip", "a2a"):
         for policy in ("off", "on"):
             rs = [
@@ -422,20 +444,23 @@ def report(data, out):
             usage_rows.append(
                 dict(protocol=protocol, policy=policy, n=len(rs), **totals)
             )
-            usage_tex.append(
-                " & ".join(
-                    (
-                        protocol.upper(),
-                        policy,
-                        str(totals["calls"]),
-                        f"{totals['input_tokens'] / 1e6:.2f}",
-                        f"{totals['cached_input_tokens'] / 1e6:.2f}",
-                        f"{totals['output_tokens'] / 1000:.2f}",
-                        f"{totals['seconds'] / len(rs):.1f}",
-                    )
-                )
-                + r" \\"
-            )
+    usage_tex = []
+    for label, values in (
+        ("Model calls", [str(r["calls"]) for r in usage_rows]),
+        ("Input tokens (M)", [f"{r['input_tokens'] / 1e6:.2f}" for r in usage_rows]),
+        (
+            r"\hspace{0.8em}of which cached (M)",
+            [f"{r['cached_input_tokens'] / 1e6:.2f}" for r in usage_rows],
+        ),
+        ("Output tokens (k)", [f"{r['output_tokens'] / 1e3:.2f}" for r in usage_rows]),
+        (
+            "Mean workflow time (s)",
+            [f"{r['seconds'] / r['n']:.1f}" for r in usage_rows],
+        ),
+    ):
+        if label == "Mean workflow time (s)":
+            usage_tex.append(r"\addlinespace[2pt]")
+        usage_tex.append(" & ".join([label, *values]) + r" \\")
     tabulate(out / "usage.csv", usage_rows)
     (out / "workflow-usage.tex").write_text(
         "\n".join(usage_tex + [r"\bottomrule"]) + "\n"
