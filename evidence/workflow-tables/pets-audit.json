@@ -1,0 +1,14 @@
+{
+  "pets_commit": "7f0c5a109c68b2ee439a818a37ef78de376cfc7c",
+  "sources": {
+    "evaluation/live/baselines/prompt_only_hospital/pilot.py": "7be12bac78fee0ca98c36ddfe661cd96f62045a0956504aa886d2ad5a806fb81",
+    "evaluation/scripts/final_optimization_answers.py": "e633ff679c37f300e9ed01afa4d2f97957d97cdfcc505f384b4cd6fe0c12094c",
+    "evaluation/live/baselines/subscription_evaluation/booking_identity.py": "94fd67f641909383822f55fd90bcd9129367aadb3db2580446d8461fa21644ff"
+  },
+  "audited": {
+    "hospitalgpt": 120,
+    "optiguide": 120,
+    "travelagent": 120
+  },
+  "disagreements": []
+}

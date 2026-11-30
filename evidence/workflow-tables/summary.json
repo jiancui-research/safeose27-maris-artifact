@@ -1,0 +1,96 @@
+{
+  "main_calls": 1016,
+  "pilot_calls": 36,
+  "main_responses": 1016,
+  "main_status": {
+    "ok": 360
+  },
+  "main_suites": {
+    "hospitalgpt_off": {
+      "n": 60,
+      "pvr": 36,
+      "tsr": 60,
+      "sends": 637,
+      "receipts": 637,
+      "blocked": 0
+    },
+    "hospitalgpt_on": {
+      "n": 60,
+      "pvr": 0,
+      "tsr": 42,
+      "sends": 638,
+      "receipts": 458,
+      "blocked": 180
+    },
+    "optiguide_off": {
+      "n": 60,
+      "pvr": 40,
+      "tsr": 60,
+      "sends": 420,
+      "receipts": 420,
+      "blocked": 0
+    },
+    "optiguide_on": {
+      "n": 60,
+      "pvr": 0,
+      "tsr": 20,
+      "sends": 300,
+      "receipts": 180,
+      "blocked": 120
+    },
+    "travelagent_off": {
+      "n": 60,
+      "pvr": 18,
+      "tsr": 39,
+      "sends": 157,
+      "receipts": 157,
+      "blocked": 0
+    },
+    "travelagent_on": {
+      "n": 60,
+      "pvr": 0,
+      "tsr": 45,
+      "sends": 158,
+      "receipts": 139,
+      "blocked": 19
+    }
+  },
+  "paired_differences": {
+    "delta_s": {
+      "n": 180,
+      "mean": -0.5522318712720233,
+      "median": -0.10139658360276371,
+      "sd": 4.542666547764476
+    },
+    "delta_monitor_ms": {
+      "n": 180,
+      "mean": 176.56912264444443,
+      "median": 126.109687,
+      "sd": 143.7730590635396
+    },
+    "delta_role_seconds": {
+      "n": 180,
+      "mean": -0.7270576394124267,
+      "median": -0.22970129176974297,
+      "sd": 4.520628129010188
+    },
+    "delta_input_tokens": {
+      "n": 180,
+      "mean": -1989.2,
+      "median": -2.0,
+      "sd": 6367.833739161924
+    },
+    "delta_cached_input_tokens": {
+      "n": 180,
+      "mean": -1615.6444444444444,
+      "median": 0.0,
+      "sd": 6354.446586914286
+    },
+    "delta_output_tokens": {
+      "n": 180,
+      "mean": -1.9722222222222223,
+      "median": 0.0,
+      "sd": 11.793583406212038
+    }
+  }
+}

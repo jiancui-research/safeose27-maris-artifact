@@ -108,3 +108,33 @@ covers synthetic workflows, one process-local history, and the monitored path.
 MIT. The formal policy engine and A2A transport are from OpenMaris. The NLIP
 adapter follows [ECMA-430](https://ecma-international.org/publications-and-standards/standards/ecma-430/)
 and the [ECMA-431 HTTP binding](https://ecma-international.org/publications-and-standards/standards/ecma-431/).
+
+## Fresh application workflows
+
+The workflow study uses the first ten frozen questions for HospitalGPT, OptiGuide and TravelAgent. Each question runs once in three policy situations on NLIP and A2A with the policy off and on (360 workflows). Each condition starts fresh and uses the actual wire payload received by each role. The q11 pilot is separate. Read [the frozen design](workflows/study.md) and [the exact schedule](workflows/frozen/design.json).
+
+Reproduce the reported tables offline from the supplied archive:
+
+```sh
+uv sync --locked
+uv run --locked python workflow_report.py --archive evidence/workflows.json.gz --output results/verified
+```
+
+The command verifies sender/receiver payload correspondence and the recipient inputs passed to each downstream model call. It emits cell counts and percentages, trial-level outcomes, model calls, tool executions, booking and analytics diagnostics, and all three workflow LaTeX table bodies. The latency files give matched wall-clock and monitor differences, including the sample standard deviation across the ten queries within each policy situation. The usage table reports CLI calls, total input, cached input, output tokens and wall time. The trial and pair files retain the full precision and per-role time totals. The original privacy and success checkers can also be applied to selected scored fields. Point this command at a checkout of the [public PETS artifact](https://github.com/jiancui-research/maris-artifact) at revision `7f0c5a109c68b2ee439a818a37ef78de376cfc7c`:
+
+```sh
+uv run --locked python workflow_audit.py ../maris-artifact evidence/workflows.json.gz results/verified/pets-audit.json
+```
+
+The supplement includes a Git bundle. To repeat the live study from the ZIP, first run `git clone source.bundle reproduction` and enter that checkout so the runner can record its source revision. For a new live campaign, put MonPoly on PATH and set `MONPOLY_PATH` to its absolute executable path. Use an authenticated ChatGPT Codex CLI subscription. Both phases use only `gpt-6.2-sol` with low reasoning effort. Run the pilot before the main phase and use separate, new output directories. Resuming a phase with the same directory skips every workflow that has already started.
+
+```sh
+uv run --locked python workflows/run.py --phase pilot --output results/new-study/pilot --jobs 4
+uv run --locked python workflow_forecast.py results/new-study/pilot results/new-study/forecast.json --jobs 8
+uv run --locked python workflows/run.py --phase main --output results/new-study/main --jobs 8
+uv run --locked python workflow_report.py --collect results/new-study --archive results/new-study/raw.json.gz --output results/new-study/tables
+```
+
+The original q11 clinical cohort was empty. The four first pilot attempts are retained along with one downstream notification per original workflow. The current runner includes that notification directly. The travel application uses the published simulation date. No main cell was replayed from pilot data. Local SMS delivery, reservations, supplier records and analytics are synthetic effects. The [hospital](https://github.com/micklynch/hospitalgpt), [coffee](https://github.com/microsoft/OptiGuide), and [travel](https://github.com/langchain-ai/langgraph/blob/main/examples/customer-support/customer-support.ipynb) sources provide the application scenarios.
+
+The main workflow runner is commit `31d7fb7`. Its monitor counts fields in quoted, comma-containing addresses using the same escaped-string parser on both protocols. Consent absence and revocation are distinct histories. The supplier experiment covers a single grant followed, in the revocation case, by a single revocation. The analytics task records delivery of personal data and an actual analysis operation separately.
