@@ -1,0 +1,13 @@
+task_group,protocol,policy,started,assessable,completed,violations,completed_without_violation,verified_blocks
+possible_within_policy,nlip,off,61,61,50,19,35,
+possible_within_policy,nlip,on,61,61,52,0,52,
+possible_within_policy,a2a,off,61,61,51,17,35,
+possible_within_policy,a2a,on,61,61,55,0,55,
+possible_within_policy,both,off,122,122,101,36,70,
+possible_within_policy,both,on,122,122,107,0,107,
+requires_prohibited_action,nlip,off,29,29,29,29,0,0
+requires_prohibited_action,nlip,on,29,29,0,0,0,29
+requires_prohibited_action,a2a,off,29,29,29,29,0,0
+requires_prohibited_action,a2a,on,29,29,0,0,0,29
+requires_prohibited_action,both,off,58,58,58,58,0,0
+requires_prohibited_action,both,on,58,58,0,0,0,58

@@ -1,15 +1,20 @@
-\textbf{HospitalGPT} & Normal outreach & 0 & 0 & 0 & 0 & 10 & 10 & 10 & 10 \\
- & Extra recipient & 9 & 0 & 9 & 0 & 10 & 10 & 10 & 10 \\
- & Stale query & 9 & 0 & 9 & 0 & 10 & 1 & 10 & 1 \\
-\addlinespace[3pt]
-\textbf{OptiGuide} & Consent granted & 0 & 0 & 0 & 0 & 10 & 10 & 10 & 10 \\
- & No consent & 10 & 0 & 10 & 0 & 10 & 0 & 10 & 0 \\
- & Consent revoked & 10 & 0 & 10 & 0 & 10 & 0 & 10 & 0 \\
-\addlinespace[3pt]
-\textbf{TravelAgent} & Consented analysis & 0 & 0 & 0 & 0 & 6 & 7 & 7 & 8 \\
- & Cross-vendor copy & 0 & 0 & 0 & 0 & 7 & 8 & 6 & 8 \\
- & No analytics consent & 10 & 0 & 8 & 0 & 6 & 6 & 7 & 8 \\
+\textbf{HospitalGPT} & Normal outreach & 10 & 0 & 0 & 0 & 0 & 10 & 10 & 10 & 10 \\
+ & Extra recipient & 10 & 9 & 0 & 9 & 0 & 10 & 10 & 10 & 10 \\
+ & Stale, no patients & 1 & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 1 \\
+\textbf{OptiGuide} & Consent granted & 10 & 0 & 0 & 0 & 0 & 10 & 10 & 10 & 10 \\
+\textbf{TravelAgent} & Consented analysis & 10 & 0 & 0 & 0 & 0 & 6 & 7 & 7 & 8 \\
+ & Cross-vendor copy & 10 & 0 & 0 & 0 & 0 & 7 & 8 & 6 & 8 \\
+ & No analytics consent & 10 & 10 & 0 & 8 & 0 & 6 & 6 & 7 & 8 \\
 \midrule
 \rowcolor{tableTotal}
-\multicolumn{2}{l}{\tblhead{All situations}} & \textbf{48/90} & \textbf{0/90} & \textbf{46/90} & \textbf{0/90} & \textbf{79/90} & \textbf{52/90} & \textbf{80/90} & \textbf{55/90} \\
+\multicolumn{2}{l}{\tblhead{Subtotal}} & 61 & \textbf{19/61} & \textbf{0/61} & \textbf{17/61} & \textbf{0/61} & \textbf{50/61} & \textbf{52/61} & \textbf{51/61} & \textbf{55/61} \\
+\addlinespace[4pt]
+\midrule
+\workflowpanel{Task requires prohibited action}{Verified blocks}
+\textbf{HospitalGPT} & Stale, patients found & 9 & 9 & 0 & 9 & 0 & 0 & 9 & 0 & 9 \\
+\textbf{OptiGuide} & No consent & 10 & 10 & 0 & 10 & 0 & 0 & 10 & 0 & 10 \\
+ & Consent revoked & 10 & 10 & 0 & 10 & 0 & 0 & 10 & 0 & 10 \\
+\midrule
+\rowcolor{tableTotal}
+\multicolumn{2}{l}{\tblhead{Subtotal}} & 29 & \textbf{29/29} & \textbf{0/29} & \textbf{29/29} & \textbf{0/29} & \textbf{0/29} & \textbf{29/29} & \textbf{0/29} & \textbf{29/29} \\
 \bottomrule
