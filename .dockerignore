@@ -6,6 +6,11 @@
 !policy.sig
 !scenarios.json
 !verify_evidence.py
+!workflow_audit.py
+!workflow_forecast.py
+!workflow_report.py
+!workflows/
+!workflows/**
 !pyproject.toml
 !uv.lock
 !evidence/
