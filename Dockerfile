@@ -13,6 +13,7 @@ RUN sudo ln -s "$(opam var bin)/monpoly" "$MONPOLY_PATH"
 RUN mkdir -p /home/opam/artifact
 WORKDIR /home/opam/artifact
 COPY --chown=opam:opam pyproject.toml uv.lock ./
+COPY --chown=opam:opam adapters/ adapters/
 RUN uv sync --locked --python 3.12
 COPY --chown=opam:opam evaluate.py model_runs.py policy.mfotl policy.sig scenarios.json verify_evidence.py workflow_audit.py workflow_forecast.py workflow_report.py ./
 COPY --chown=opam:opam workflows/ workflows/

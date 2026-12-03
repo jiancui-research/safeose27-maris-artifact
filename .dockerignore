@@ -1,5 +1,7 @@
 **
 !Dockerfile
+!adapters/
+!adapters/**
 !evaluate.py
 !model_runs.py
 !policy.mfotl
